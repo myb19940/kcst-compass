@@ -1,0 +1,12 @@
+# Factor card: <name>
+- Definition:
+- Data source(s):
+- Normalisation (to [−1,1], neutral 0):
+- Family and weight (default, configurable):
+- Expected relationship (hypothesis):
+- Evidence requirement (n_min, κ):
+- Missing-data handling (must be neutral):
+- Mathematical justification:
+- Validation results: (none yet)
+- Known limitations:
+- Status: DRAFT | REVIEWED (11) | VALIDATED (28)

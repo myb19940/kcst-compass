@@ -1,0 +1,14 @@
+# T-XXX: <title>
+- **Assigned agent:** 
+- **Reviewers:** 
+- **Milestone / phase:** 
+- **Spec refs:** REQ-
+- **Objective:** 
+- **Allowed paths:** 
+- **Dependencies:** T-
+- **Acceptance criteria:**
+  - [ ] 
+- **Status:** PROPOSED
+- **Test evidence:** (commands + real output)
+- **Review status:** 
+- **Notes / decisions:** 
