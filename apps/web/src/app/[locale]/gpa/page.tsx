@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Card, Shell } from "@/components/Shell";
+import { PageHeader, Shell, Stat } from "@/components/Shell";
 import type { Gpa } from "@/lib/api";
 import { loadOrStatus } from "@/lib/load";
 
@@ -9,25 +9,27 @@ export default async function GpaPage({ params }: { params: Promise<{ locale: st
   const res = await loadOrStatus<Gpa>("/gpa");
   return (
     <Shell current="gpa">
-      <h1 className="mb-5 text-2xl font-semibold">{t("title")}</h1>
+      <PageHeader title={t("title")} />
       {"gpa" in res ? (
         <>
           <div className="grid gap-4 sm:grid-cols-3">
-            <Card title={t("cumulative")}>
-              <p className="text-3xl font-semibold" dir="ltr">{res.gpa ?? "—"}</p>
-              {res.gpa === null ? <p className="text-sm text-muted">{t("none")}</p> : null}
-            </Card>
-            <Card title={t("gpaCredits")}>
-              <p className="text-xl" dir="ltr">{res.gpa_credits}</p>
-            </Card>
-            <Card title={t("earnedCredits")}>
-              <p className="text-xl" dir="ltr">{res.earned_credits}</p>
-            </Card>
+            <Stat label={t("cumulative")} emphasis>
+              <p className="num text-3xl font-bold tracking-tight text-brand" dir="ltr">{res.gpa ?? "—"}</p>
+              {res.gpa === null ? <p className="mt-1 text-sm text-muted">{t("none")}</p> : null}
+            </Stat>
+            <Stat label={t("gpaCredits")}>
+              <p className="num text-2xl font-semibold" dir="ltr">{res.gpa_credits}</p>
+            </Stat>
+            <Stat label={t("earnedCredits")}>
+              <p className="num text-2xl font-semibold" dir="ltr">{res.earned_credits}</p>
+            </Stat>
           </div>
-          {!res.policy_confirmed ? <p className="mt-4 text-sm text-warning">{t("placeholder")}</p> : null}
+          {!res.policy_confirmed ? (
+            <p className="mt-4 rounded-lg bg-warning-soft px-4 py-3 text-sm text-warning">{t("placeholder")}</p>
+          ) : null}
         </>
       ) : (
-        <p className="text-warning">
+        <p className="rounded-lg bg-warning-soft px-4 py-3 text-warning">
           {res.code === "retake_policy_open"
             ? t("retake")
             : res.code === "missing_credits"

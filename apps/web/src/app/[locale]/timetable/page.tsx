@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Card, Shell } from "@/components/Shell";
+import { Card, PageHeader, Shell } from "@/components/Shell";
 import type { Section, Term } from "@/lib/api";
 import { hhmm, weekdayName } from "@/lib/format";
 import { load } from "@/lib/load";
@@ -32,16 +32,15 @@ export default async function TimetablePage({
 
   return (
     <Shell current="timetable">
-      <h1 className="mb-2 text-2xl font-semibold">{t("title")}</h1>
-      <p className="mb-5 text-sm text-muted">{t("source")}</p>
+      <PageHeader title={t("title")} subtitle={t("source")} />
       {!term ? (
         <p className="text-muted">{t("noTimetable")}</p>
       ) : (
         <>
           <form className="mb-5 flex flex-wrap items-end gap-3 text-sm" role="search">
-            <label className="flex flex-col gap-1">
-              <span>{t("term")}</span>
-              <select name="term" defaultValue={term.code} className="rounded-md border border-border bg-bg px-3 py-2">
+            <label className="flex flex-col gap-1.5">
+              <span className="font-medium">{t("term")}</span>
+              <select name="term" defaultValue={term.code} className="input">
                 {terms.map((x) => (
                   <option key={x.code} value={x.code}>
                     {locale === "ar" ? x.name_ar : x.name_en}
@@ -49,18 +48,13 @@ export default async function TimetablePage({
                 ))}
               </select>
             </label>
-            <label className="flex min-w-56 flex-1 flex-col gap-1">
-              <span>{t("search")}</span>
-              <input
-                name="q"
-                defaultValue={q}
-                placeholder={t("searchHint")}
-                className="rounded-md border border-border bg-bg px-3 py-2"
-              />
+            <label className="flex min-w-56 flex-1 flex-col gap-1.5">
+              <span className="font-medium">{t("search")}</span>
+              <input name="q" defaultValue={q} placeholder={t("searchHint")} className="input" />
             </label>
-            <label className="flex flex-col gap-1">
-              <span>{t("day")}</span>
-              <select name="day" defaultValue={day} className="rounded-md border border-border bg-bg px-3 py-2">
+            <label className="flex flex-col gap-1.5">
+              <span className="font-medium">{t("day")}</span>
+              <select name="day" defaultValue={day} className="input">
                 <option value="">{t("anyDay")}</option>
                 {TEACHING_DAYS.map((d) => (
                   <option key={d} value={d}>
@@ -69,29 +63,29 @@ export default async function TimetablePage({
                 ))}
               </select>
             </label>
-            <button className="rounded-md bg-brand px-4 py-2 text-brand-contrast">{t("show")}</button>
+            <button className="btn btn-primary">{t("show")}</button>
           </form>
-          <p className="mb-3 text-sm text-muted">{t("count", { courses: byCourse.size, sections: sections.length })}</p>
+          <p className="mb-4 text-sm text-muted">{t("count", { courses: byCourse.size, sections: sections.length })}</p>
           <div className="grid gap-4">
             {[...byCourse.entries()].map(([code, rows]) => (
               <Card key={code} title={`${code} · ${rows[0].course_name}`}>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm">
-                    <thead className="text-muted">
+                <div className="table-wrap">
+                  <table className="data-table">
+                    <thead>
                       <tr>
-                        <th className="py-1 text-start font-normal">{t("section")}</th>
-                        <th className="py-1 text-start font-normal">{t("type")}</th>
-                        <th className="py-1 text-start font-normal">{t("when")}</th>
-                        <th className="py-1 text-start font-normal">{t("room")}</th>
-                        <th className="py-1 text-start font-normal">{t("instructor")}</th>
+                        <th>{t("section")}</th>
+                        <th>{t("type")}</th>
+                        <th>{t("when")}</th>
+                        <th>{t("room")}</th>
+                        <th>{t("instructor")}</th>
                       </tr>
                     </thead>
                     <tbody>
                       {rows.map((s) => (
-                        <tr key={`${s.component}-${s.section}`} className="border-t border-border align-top">
-                          <td className="py-2"><span dir="ltr">{s.section}</span></td>
-                          <td className="py-2">{t(`component.${s.component}`)}</td>
-                          <td className="py-2">
+                        <tr key={`${s.component}-${s.section}`}>
+                          <td className="num font-medium"><span dir="ltr">{s.section}</span></td>
+                          <td>{t(`component.${s.component}`)}</td>
+                          <td className="num">
                             {s.meetings.map((m, i) => (
                               <div key={i}>
                                 {weekdayName(m.weekday, locale)}{" "}
@@ -101,10 +95,10 @@ export default async function TimetablePage({
                               </div>
                             ))}
                           </td>
-                          <td className="py-2">
+                          <td className="num">
                             <span dir="ltr">{[...new Set(s.meetings.map((m) => m.room ?? "—"))].join(", ")}</span>
                           </td>
-                          <td className="py-2">{s.instructor ?? t("tba")}</td>
+                          <td>{s.instructor ?? t("tba")}</td>
                         </tr>
                       ))}
                     </tbody>

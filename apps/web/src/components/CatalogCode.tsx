@@ -31,8 +31,8 @@ export function CatalogCode({
     fill("credit_units", c.credit_units === null ? null : String(Number(c.credit_units)));
   }
   return (
-    <label className="flex flex-col gap-1 text-sm">
-      <span>{label}</span>
+    <label className="flex flex-col gap-1.5 text-sm">
+      <span className="font-medium">{label}</span>
       <input
         name="course_code"
         required
@@ -42,7 +42,7 @@ export function CatalogCode({
         placeholder={placeholder}
         aria-describedby="kcst-catalog-hint"
         onChange={onChange}
-        className="rounded-md border border-border bg-bg px-3 py-2 text-text"
+        className="input"
       />
       <span id="kcst-catalog-hint" className="text-xs text-muted">
         {hint}

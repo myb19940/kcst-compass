@@ -1,15 +1,15 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Card, Shell } from "@/components/Shell";
+import { Badge, Card, PageHeader, Shell, type BadgeTone } from "@/components/Shell";
 import type { CalendarEvent, Term } from "@/lib/api";
 import { formatRange, todayInKuwait } from "@/lib/format";
 import { load } from "@/lib/load";
 
 const SEASONS = ["fall", "spring", "summer"] as const;
-const CHIP: Record<string, string> = {
-  exams: "bg-brand text-brand-contrast",
-  holiday: "bg-surface-2 text-text",
-  break: "bg-surface-2 text-text",
-  deadline: "border border-warning text-warning",
+const TONE: Record<string, BadgeTone> = {
+  exams: "brand",
+  holiday: "success",
+  break: "neutral",
+  deadline: "warning",
 };
 
 export default async function CalendarPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -22,10 +22,9 @@ export default async function CalendarPage({ params }: { params: Promise<{ local
   const upcoming = terms.filter((x) => x.starts_on && x.starts_on > today);
   return (
     <Shell current="calendar">
-      <h1 className="mb-2 text-2xl font-semibold">{t("title")}</h1>
-      <p className="mb-5 text-sm text-muted">{t("source")}</p>
+      <PageHeader title={t("title")} subtitle={t("source")} />
       {upcoming.length > 0 ? (
-        <div className="mb-5">
+        <div className="mb-6">
           <Card title={t("nextTerm")}>
             {upcoming.map((x) => (
               <p key={x.code} className="font-medium">
@@ -38,8 +37,8 @@ export default async function CalendarPage({ params }: { params: Promise<{ local
         </div>
       ) : null}
       {years.map((y) => (
-        <section key={y} className="mb-6">
-          <h2 className="mb-3 text-lg font-semibold" dir="ltr">
+        <section key={y} className="mb-8">
+          <h2 className="mb-3 text-lg font-semibold tracking-tight" dir="ltr">
             {t("year", { year: y })}
           </h2>
           <div className="grid gap-4">
@@ -52,14 +51,12 @@ export default async function CalendarPage({ params }: { params: Promise<{ local
                     {rows.map((e, i) => {
                       const past = e.ends_on < today;
                       return (
-                        <li key={i} className={`flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2 ${past ? "opacity-60" : ""}`}>
-                          <span className="w-56 shrink-0 text-muted">
+                        <li key={i} className={`flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0 ${past ? "opacity-70" : ""}`}>
+                          <span className="num w-full shrink-0 text-muted sm:w-56">
                             {e.starts_on === null ? t("until", { date: formatRange(null, e.ends_on, locale) }) : formatRange(e.starts_on, e.ends_on, locale)}
                           </span>
                           <span className="flex-1">{locale === "ar" ? (e.title_ar ?? e.title_en) : e.title_en}</span>
-                          <span className={`rounded-full px-2 py-0.5 text-xs ${CHIP[e.category] ?? "text-muted"}`}>
-                            {t(`category.${e.category}`)}
-                          </span>
+                          <Badge tone={TONE[e.category] ?? "neutral"}>{t(`category.${e.category}`)}</Badge>
                         </li>
                       );
                     })}
