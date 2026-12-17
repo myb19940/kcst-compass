@@ -1,5 +1,5 @@
 -- KCST Compass — proposed schema v0.1 (PostgreSQL 16)
--- Status: PROPOSED, owned by 04 Database Architect. Not a migration yet.
+-- Reference snapshot of the full schema, owned by 04 Database Architect. The source of truth is database/migrations/ (0001 + 0002...).
 -- Conventions: uuid PKs, university_id on tenant-owned rows, provenance on academic rows,
 -- soft history via versioned config tables. Finance and clinic live in isolated schemas.
 
@@ -44,13 +44,14 @@ CREATE TABLE core.role (
   code text PRIMARY KEY  -- student, professor, registration, administration, finance, library, clinic, security, student_life, club_manager, super_admin
 );
 CREATE TABLE core.user_role (
-  user_id uuid REFERENCES core.app_user(id) ON DELETE CASCADE,
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id uuid NOT NULL REFERENCES core.app_user(id) ON DELETE CASCADE,
   role_code text REFERENCES core.role(code),
   scope_type text,  -- null = university-wide; 'department','club','course_section'
   scope_id uuid,
   granted_by uuid REFERENCES core.app_user(id),
   granted_at timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (user_id, role_code, scope_type, scope_id)
+  UNIQUE NULLS NOT DISTINCT (user_id, role_code, scope_type, scope_id)
 );
 
 -- ============ Programs, catalog, degree plans ============
