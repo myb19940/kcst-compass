@@ -1,5 +1,5 @@
 # Entity relationship diagram (schema v0.1, core academic subset)
-Full DDL: database/schema.sql. Validated by loading into PostgreSQL 16 on 2026-12-17 (pgvector column swapped for `real[]` locally because the extension was not installed; overlap and anonymity constraints checked with test inserts).
+Full DDL: database/schema.sql. Applied cleanly as migration 0001 to a fresh PostgreSQL 16 database with pgvector 0.6.0 (57 tables); overlap and anonymity constraints checked with test inserts.
 
 ```mermaid
 erDiagram

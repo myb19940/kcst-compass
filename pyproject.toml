@@ -1,0 +1,29 @@
+[project]
+name = "kcst-compass"
+version = "0.0.1"
+requires-python = ">=3.12"
+dependencies = ["aaie"]
+
+[tool.uv.workspace]
+members = ["academic-engine"]
+
+[tool.uv.sources]
+aaie = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "hypothesis>=6", "ruff>=0.6", "mypy>=1.11", "types-PyYAML"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+packages = ["aaie"]
+mypy_path = "academic-engine/src"
+
+[tool.pytest.ini_options]
+testpaths = ["academic-engine/tests"]

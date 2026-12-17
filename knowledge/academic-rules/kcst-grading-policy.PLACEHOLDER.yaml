@@ -1,0 +1,18 @@
+# UNCONFIRMED placeholder for development and tests only (register Q-ACAD-01..04).
+# Replace every value with KCST's official policy before any real use. Do not ship.
+university: KCST
+version: 0
+confirmed: false
+gpa_decimals: 2
+retake_policy: OPEN   # Q-ACAD-02: latest | highest | all
+scale:
+  A:  {kind: letter,    grade_points: 4.0, counts_in_gpa: true,  earns_credit: true,  satisfies_requirement: true}
+  B:  {kind: letter,    grade_points: 3.0, counts_in_gpa: true,  earns_credit: true,  satisfies_requirement: true}
+  C:  {kind: letter,    grade_points: 2.0, counts_in_gpa: true,  earns_credit: true,  satisfies_requirement: true}
+  D:  {kind: letter,    grade_points: 1.0, counts_in_gpa: true,  earns_credit: true,  satisfies_requirement: true}
+  F:  {kind: letter,    grade_points: 0.0, counts_in_gpa: true,  earns_credit: false, satisfies_requirement: false}
+  T:  {kind: transfer,                     counts_in_gpa: false, earns_credit: true,  satisfies_requirement: true}
+  P:  {kind: pass_fail,                    counts_in_gpa: false, earns_credit: true,  satisfies_requirement: true}   # Foundation credit treatment OPEN (Q-ACAD-03)
+  FL: {kind: pass_fail,                    counts_in_gpa: false, earns_credit: false, satisfies_requirement: false}
+  EX: {kind: exempt,                       counts_in_gpa: false, earns_credit: false, satisfies_requirement: true}
+  W:  {kind: status,                       counts_in_gpa: false, earns_credit: false, satisfies_requirement: false}  # OPEN (Q-ACAD-04)

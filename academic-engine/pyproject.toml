@@ -1,0 +1,13 @@
+[project]
+name = "aaie"
+version = "0.0.1"
+description = "Adaptive Academic Intelligence Engine: pure, deterministic academic logic"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aaie"]
