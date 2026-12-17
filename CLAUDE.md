@@ -2,7 +2,7 @@
 
 KCST Compass is the student/faculty/admin platform for Kuwait College of Science and Technology.
 AAIE (Adaptive Academic Intelligence Engine) is the university-agnostic academic intelligence core underneath it.
-Project owner: Mohammad. Current phase: **Phase 0 (planning) — awaiting owner approval. Do not start full implementation.**
+Project owner: Mohammad. Current phase: **M1 (foundation + student core slice), approved 2026-12-17.** Later milestones still need owner approval (ROADMAP.md).
 
 ## Read first
 1. MASTER_SPECIFICATION.md (requirements, IDs `REQ-*`)

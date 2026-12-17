@@ -11,7 +11,7 @@ export function AddForm({
 }: {
   action: (s: FormState, f: FormData) => Promise<FormState>;
   submitLabel: string;
-  messages: { duplicate: string; invalid: string; generic: string };
+  messages: { duplicate: string; invalid: string; generic: string; inMyCourses?: string };
   children: React.ReactNode;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
@@ -27,7 +27,7 @@ export function AddForm({
         </button>
         {state.error ? (
           <p role="alert" className="text-sm text-danger">
-            {messages[state.error]}
+            {messages[state.error] ?? messages.generic}
           </p>
         ) : null}
       </div>

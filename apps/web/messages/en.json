@@ -1,6 +1,17 @@
 {
-  "app": { "name": "KCST Compass", "skip": "Skip to content" },
-  "nav": { "home": "Home", "courses": "My Courses", "history": "Academic History", "gpa": "GPA", "signOut": "Sign out", "language": "العربية", "theme": "Theme" },
+  "app": {
+    "name": "KCST Compass",
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "My Courses",
+    "history": "Academic History",
+    "gpa": "GPA",
+    "signOut": "Sign out",
+    "language": "العربية",
+    "theme": "Theme"
+  },
   "home": {
     "hello": "Hello, {name}",
     "universityId": "University ID",
@@ -17,18 +28,51 @@
   "courses": {
     "title": "My Courses",
     "intro": "Courses you are already registered in at KCST.",
-    "add": "Add course", "code": "Course code", "name": "Course name", "section": "Section", "instructor": "Instructor", "credits": "Credit units",
-    "optional": "optional", "grades": "Grades", "details": "Details", "empty": "No courses yet.", "duplicate": "This course is already in My Courses.", "invalid": "Check the course code and name."
+    "add": "Add course",
+    "code": "Course code",
+    "name": "Course name",
+    "section": "Section",
+    "instructor": "Instructor",
+    "credits": "Credit units",
+    "optional": "optional",
+    "grades": "Grades",
+    "details": "Details",
+    "empty": "No courses yet.",
+    "duplicate": "This course is already in My Courses.",
+    "invalid": "Check the course code and name."
   },
   "history": {
-    "title": "Academic History", "add": "Add past course", "grade": "Final grade", "term": "Semester", "empty": "No past courses recorded yet.",
-    "duplicate": "This course is already recorded for that semester.", "invalid": "Check the details. The grade must be an official grade symbol."
+    "title": "Academic History",
+    "add": "Add past course",
+    "grade": "Final grade",
+    "term": "Semester",
+    "empty": "No past courses recorded yet.",
+    "duplicate": "This course is already recorded for that semester.",
+    "invalid": "Check the details. Use an official grade symbol and a semester like Fall 2024.",
+    "inMyCourses": "This course is in My Courses. Record its final grade there.",
+    "termHint": "e.g. Fall 2024"
   },
   "gpa": {
-    "title": "GPA", "cumulative": "Cumulative GPA", "gpaCredits": "GPA credits", "earnedCredits": "Earned credits", "none": "No graded courses yet",
+    "title": "GPA",
+    "cumulative": "Cumulative GPA",
+    "gpaCredits": "GPA credits",
+    "earnedCredits": "Earned credits",
+    "none": "No graded courses yet",
     "placeholder": "Calculated with a provisional grading scale until KCST confirms its official policy.",
-    "retake": "Your history includes a repeated course. The GPA will appear once KCST's retake policy is confirmed."
+    "retake": "Your history includes a repeated course. The GPA will appear once KCST's retake policy is confirmed.",
+    "missingCredits": "Some past courses are missing credit units. Add them to see your GPA.",
+    "termOrder": "A repeated course is missing its semester. Add it to see your GPA.",
+    "unavailable": "Your GPA can't be shown right now."
   },
-  "login": { "title": "Sign in", "dev": "Development sign-in (synthetic accounts only)", "subject": "Account subject", "submit": "Sign in", "unavailable": "Sign-in is not configured yet." },
-  "common": { "save": "Save", "error": "Something went wrong. Try again." }
+  "login": {
+    "title": "Sign in",
+    "dev": "Development sign-in (synthetic accounts only)",
+    "subject": "Account subject",
+    "submit": "Sign in",
+    "unavailable": "Sign-in is not configured yet."
+  },
+  "common": {
+    "save": "Save",
+    "error": "Something went wrong. Try again."
+  }
 }

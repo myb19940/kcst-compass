@@ -49,13 +49,13 @@ export default async function History({ params }: { params: Promise<{ locale: st
         <AddForm
           action={addHistoryAction}
           submitLabel={t("add")}
-          messages={{ duplicate: t("duplicate"), invalid: t("invalid"), generic: tcm("error") }}
+          messages={{ duplicate: t("duplicate"), invalid: t("invalid"), generic: tcm("error"), inMyCourses: t("inMyCourses") }}
         >
           <Field name="course_code" label={tc("code")} required dir="ltr" autoComplete="off" />
           <Field name="course_name" label={tc("name")} required />
           <Field name="credit_units" label={tc("credits")} required type="number" min={0} max={12} step="0.5" dir="ltr" />
           <Field name="final_grade" label={t("grade")} required dir="ltr" maxLength={4} />
-          <Field name="term_label" label={t("term")} required />
+          <Field name="term_label" label={t("term")} required placeholder={t("termHint")} />
         </AddForm>
       </Card>
     </Shell>

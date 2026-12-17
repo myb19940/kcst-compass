@@ -74,10 +74,10 @@ def test_student_c_gpa_excludes_transfer(client: TestClient, people: dict[str, u
     assert r["earned_credits"] == "24.0"
 
 
-def test_retake_with_unconfirmed_policy_is_409(client: TestClient, people: dict[str, uuid.UUID]) -> None:
+def test_retake_without_semesters_is_409(client: TestClient, people: dict[str, uuid.UUID]) -> None:
     r = client.get("/api/v1/me/gpa", headers=auth(sub(people, "h")))
     assert r.status_code == 409
-    assert "retake policy is unconfirmed" in r.json()["detail"]
+    assert r.json()["detail"]["code"] == "term_order_unknown"
 
 
 def test_rls_blocks_direct_reads_of_other_students(engine: Engine, people: dict[str, uuid.UUID]) -> None:
@@ -133,3 +133,81 @@ def test_history_entry_updates_gpa(client: TestClient, people: dict[str, uuid.UU
 def test_history_rejects_unknown_grade(client: TestClient, people: dict[str, uuid.UUID]) -> None:
     bad = {"course_code": "CS101", "course_name": "x", "credit_units": "3", "final_grade": "Z", "term_label": "F"}
     assert client.post("/api/v1/me/history", headers=auth(sub(people, "a")), json=bad).status_code == 422
+
+
+def _hist(code: str, grade: str, term: str, credits: str = "3") -> dict[str, str]:
+    return {"course_code": code, "course_name": code, "credit_units": credits, "final_grade": grade, "term_label": term}
+
+
+def test_history_term_labels_are_normalised_and_ordered(client: TestClient, people: dict[str, uuid.UUID]) -> None:
+    h = auth(sub(people, "a"))
+    assert client.post("/api/v1/me/history", headers=h, json=_hist("PHY101", "C", "fall 2024")).status_code == 201
+    # Same course, same semester written differently (case, Arabic, Arabic digits) -> duplicate (T-014 #3)
+    for label in ("Fall 2024", "FALL 2024", "خريف 2024", "خريف ٢٠٢٤"):
+        r = client.post("/api/v1/me/history", headers=h, json=_hist("PHY101", "B", label))
+        assert r.status_code == 409 and r.json()["detail"]["code"] == "duplicate", label
+    assert client.post("/api/v1/me/history", headers=h, json=_hist("CHM101", "B", "Spring 2024")).status_code == 201
+    assert client.post("/api/v1/me/history", headers=h, json=_hist("BIO101", "B", "Semester X")).status_code == 422
+    terms = [x["term_label"] for x in client.get("/api/v1/me/history", headers=h).json()]
+    assert terms.index("Spring 2024") < terms.index("Fall 2024")  # chronological, not alphabetical (T-014 #4)
+
+
+def test_history_blocked_while_course_is_in_my_courses(client: TestClient, people: dict[str, uuid.UUID]) -> None:
+    h = auth(sub(people, "a"))
+    client.post("/api/v1/me/courses", headers=h, json={"course_code": "STA201", "course_name": "Statistics"})
+    r = client.post("/api/v1/me/history", headers=h, json=_hist("STA201", "A", "Fall 2025"))
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "in_my_courses"
+
+
+def test_latest_retake_rule_uses_semester_order(client: TestClient, people: dict[str, uuid.UUID], monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    """T-014 #1: with a LATEST policy the later semester must win regardless of entry order."""
+    from dataclasses import replace
+
+    from aaie.rules import RetakePolicy
+    from compass_api.routes import me
+
+    latest = replace(me.grading_policy(), retake_policy=RetakePolicy.LATEST)
+    monkeypatch.setattr(me, "grading_policy", lambda: latest)
+    h = auth(sub(people, "c"))
+    # Entered newest first on purpose
+    assert client.post("/api/v1/me/history", headers=h, json=_hist("EE260", "A", "Spring 2025")).status_code == 201
+    assert client.post("/api/v1/me/history", headers=h, json=_hist("EE260", "F", "Fall 2024")).status_code == 201
+    gpa = client.get("/api/v1/me/gpa", headers=h).json()
+    # Student C: B(3) + A(3) graded, then EE260 latest = A -> (9 + 12 + 12) / 9 = 3.67
+    assert gpa["gpa"] == "3.67", gpa
+
+
+def test_missing_credits_is_not_treated_as_zero(
+    client: TestClient, engine: Engine, people: dict[str, uuid.UUID]
+) -> None:
+    with engine.begin() as conn:
+        conn.execute(
+            text("""INSERT INTO core.course_attempt (student_id, manual_course_code, manual_course_name,
+                             status, final_grade_symbol, source, manual_term_label)
+                             VALUES (:u, 'ENG102', 'English', 'completed', 'A', 'imported', 'Fall 2023')"""),
+            {"u": people["h"]},
+        )
+    r = client.get("/api/v1/me/gpa", headers=auth(sub(people, "h")))
+    assert r.status_code == 409 and r.json()["detail"]["code"] == "missing_credits"
+
+
+def test_app_role_cannot_grant_itself_roles(engine: Engine, people: dict[str, uuid.UUID]) -> None:
+    """T-013 #1: compass_app has no write access to user_role."""
+    with engine.begin() as conn:
+        conn.execute(text("SET LOCAL ROLE compass_app"))
+        with pytest.raises(ProgrammingError, match="permission denied"):
+            conn.execute(
+                text("INSERT INTO core.user_role (user_id, role_code) VALUES (:u, 'super_admin')"), {"u": people["a"]}
+            )
+
+
+def test_app_role_cannot_insert_attempt_for_another_student(engine: Engine, people: dict[str, uuid.UUID]) -> None:
+    with engine.begin() as conn:
+        conn.execute(text("SET LOCAL ROLE compass_app"))
+        conn.execute(text("SELECT set_config('app.user_id', :u, true)"), {"u": str(people["a"])})
+        with pytest.raises(ProgrammingError, match="row-level security"):
+            conn.execute(
+                text("""INSERT INTO core.course_attempt (student_id, manual_course_code, manual_course_name,
+                                 source) VALUES (:c, 'X101', 'x', 'student_entered')"""),
+                {"c": people["c"]},
+            )

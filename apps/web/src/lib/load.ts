@@ -16,11 +16,13 @@ export async function load<T>(path: string): Promise<T> {
 }
 
 /** Like load, but returns the API status instead of throwing for expected domain states (e.g. 409). */
-export async function loadOrStatus<T>(path: string): Promise<T | { status: number; detail: string }> {
+export async function loadOrStatus<T>(
+  path: string,
+): Promise<T | { status: number; detail: string; code?: string }> {
   try {
     return await load<T>(path);
   } catch (e) {
-    if (e instanceof ApiError && e.status === 409) return { status: 409, detail: e.detail };
+    if (e instanceof ApiError && e.status === 409) return { status: 409, detail: e.detail, code: e.code };
     throw e;
   }
 }

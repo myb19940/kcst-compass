@@ -48,7 +48,7 @@ test("add a current course and a past course; GPA updates", async ({ page }, inf
   await page.locator('input[name="course_name"]').fill("Calculus");
   await page.locator('input[name="credit_units"]').fill("3");
   await page.locator('input[name="final_grade"]').fill("A");
-  await page.locator('input[name="term_label"]').fill(`Fall ${info.project.name}`);
+  await page.locator('input[name="term_label"]').fill(info.project.name === "mobile" ? "Spring 2025" : "Fall 2025");
   await page.getByRole("button", { name: "Add past course" }).click();
   await expect(page.getByRole("cell", { name: "Calculus" }).first()).toBeVisible();
 

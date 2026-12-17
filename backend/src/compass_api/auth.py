@@ -57,6 +57,7 @@ def _unauthorized(detail: str) -> HTTPException:
 
 
 _jwks_clients: dict[str, PyJWKClient] = {}
+DEV_ENVIRONMENTS = frozenset({"development", "test"})
 
 
 def decode_token(token: str, settings: Settings) -> dict[str, Any]:
@@ -73,11 +74,13 @@ def decode_token(token: str, settings: Settings) -> dict[str, Any]:
                 issuer=settings.jwt_issuer,
                 options=options,
             )
-        if settings.jwt_dev_secret is None or settings.environment == "production":
+        # Dev tokens only in explicitly named non-production environments, with a strong secret (T-013).
+        secret = settings.jwt_dev_secret.get_secret_value() if settings.jwt_dev_secret else ""
+        if settings.environment not in DEV_ENVIRONMENTS or len(secret) < 32:
             raise _unauthorized("Authentication is not configured")
         return jwt.decode(
             token,
-            settings.jwt_dev_secret.get_secret_value(),
+            secret,
             algorithms=["HS256"],
             audience=settings.jwt_audience,
             issuer=settings.jwt_issuer,

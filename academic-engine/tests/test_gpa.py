@@ -170,3 +170,12 @@ def test_property_non_gpa_symbols_never_change_gpa(h: list[Attempt], extra: list
 def test_property_gpa_within_scale(h: list[Attempt]) -> None:
     g = cumulative_gpa(BASE, h).gpa
     assert g is None or D(0) <= g <= BASE.max_grade_points
+
+
+def test_required_grade_rounds_up_so_target_is_reached() -> None:
+    # Found by code review T-014: half-up rounding returned 3.58, which only reaches 3.497.
+    hist = [att("A1", "B")]
+    r = required_for_target(BASE, hist, D("3.5"), D("18"))
+    assert r.required_average_points == D("3.59")
+    achieved = (D("3") * 3 + r.required_average_points * 18) / 21  # type: ignore[operator]
+    assert achieved >= D("3.5")

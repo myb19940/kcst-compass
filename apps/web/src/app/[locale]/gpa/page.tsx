@@ -27,7 +27,15 @@ export default async function GpaPage({ params }: { params: Promise<{ locale: st
           {!res.policy_confirmed ? <p className="mt-4 text-sm text-warning">{t("placeholder")}</p> : null}
         </>
       ) : (
-        <p className="text-warning">{t("retake")}</p>
+        <p className="text-warning">
+          {res.code === "retake_policy_open"
+            ? t("retake")
+            : res.code === "missing_credits"
+              ? t("missingCredits")
+              : res.code === "term_order_unknown"
+                ? t("termOrder")
+                : t("unavailable")}
+        </p>
       )}
     </Shell>
   );

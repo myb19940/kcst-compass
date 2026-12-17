@@ -16,6 +16,7 @@ from sqlalchemy import text
 from compass_api.auth import Principal
 from compass_api.deps import Conn, CurrentPrincipal, require_roles
 from compass_api.settings import get_settings
+from compass_api.terms import parse_term
 
 router = APIRouter(prefix="/api/v1/me", tags=["me"])
 Student = Annotated[Principal, require_roles("student")]
@@ -159,22 +160,39 @@ class HistoryOut(BaseModel):
 _STATUS_FOR_KIND = {"transfer": "transferred", "exempt": "exempted"}
 
 
+def _term_key(term_starts: date | None, label: str | None) -> tuple[int, int] | None:
+    """Chronological key for an attempt's semester: official term start date, else a parsed student label."""
+    if term_starts is not None:
+        return (term_starts.year, term_starts.timetuple().tm_yday)
+    parsed = parse_term(label) if label else None
+    return parsed[1] if parsed else None
+
+
+def _conflict(code: str, message: str) -> HTTPException:
+    return HTTPException(status.HTTP_409_CONFLICT, detail={"code": code, "message": message})
+
+
 @router.get("/history", response_model=list[HistoryOut])
 def list_history(p: Student, conn: Conn) -> list[HistoryOut]:
-    rows = conn.execute(
-        text("""SELECT a.id AS attempt_id, coalesce(c.code, a.manual_course_code) AS course_code,
+    rows = (
+        conn.execute(
+            text("""SELECT a.id AS attempt_id, coalesce(c.code, a.manual_course_code) AS course_code,
                        coalesce(c.name_en, a.manual_course_name) AS course_name,
                        coalesce(c.credit_units, a.manual_credit_units) AS credit_units,
                        a.final_grade_symbol AS final_grade, coalesce(t.code, a.manual_term_label) AS term_label,
-                       a.status::text AS status, a.source::text AS source
+                       a.status::text AS status, a.source::text AS source, t.starts_on, a.created_at
                 FROM core.course_attempt a
                 LEFT JOIN core.course c ON c.id = a.course_id
                 LEFT JOIN core.term t ON t.id = a.term_id
-                WHERE a.student_id = :u AND a.status <> 'in_progress'
-                ORDER BY t.starts_on NULLS LAST, a.manual_term_label, a.created_at"""),
-        {"u": p.user_id},
-    ).mappings()
-    return [HistoryOut(**r) for r in rows]
+                WHERE a.student_id = :u AND a.status <> 'in_progress'"""),
+            {"u": p.user_id},
+        )
+        .mappings()
+        .all()
+    )
+    # Chronological; unrecognised labels go last, then by entry time.
+    ordered = sorted(rows, key=lambda r: (_term_key(r["starts_on"], r["term_label"]) or (9999, 99), r["created_at"]))
+    return [HistoryOut(**{k: v for k, v in r.items() if k not in ("starts_on", "created_at")}) for r in ordered]
 
 
 @router.post("/history", response_model=HistoryOut, status_code=status.HTTP_201_CREATED)
@@ -185,14 +203,23 @@ def add_history(body: HistoryIn, p: Student, conn: Conn) -> HistoryOut:
         sym = policy.symbol(grade)
     except PolicyError:
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, detail=f"Unknown grade {grade!r}") from None
+    parsed = parse_term(body.term_label)
+    if parsed is None:
+        raise HTTPException(
+            status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail="Semester must look like 'Fall 2024' or 'خريف 2024' (Fall, Spring or Summer and a year)",
+        )
+    term_label = parsed[0]
     code = body.course_code.upper().replace(" ", "").replace("-", "")
-    dup = conn.execute(
-        text("""SELECT 1 FROM core.course_attempt WHERE student_id = :u AND upper(manual_course_code) = :c
-                AND manual_term_label = :t AND status <> 'in_progress'"""),
-        {"u": p.user_id, "c": code, "t": body.term_label},
-    ).first()
-    if dup:
-        raise HTTPException(status.HTTP_409_CONFLICT, detail="This course is already recorded for that semester")
+    existing = conn.execute(
+        text("""SELECT status::text AS status, manual_term_label FROM core.course_attempt
+                WHERE student_id = :u AND upper(manual_course_code) = :c"""),
+        {"u": p.user_id, "c": code},
+    ).all()
+    if any(r.status == "in_progress" for r in existing):
+        raise _conflict("in_my_courses", "This course is in My Courses. Record its final grade there instead.")
+    if any(r.manual_term_label and (parse_term(r.manual_term_label) or ("",))[0] == term_label for r in existing):
+        raise _conflict("duplicate", "This course is already recorded for that semester")
     st = _STATUS_FOR_KIND.get(sym.kind.value, "withdrawn" if grade == "W" else "completed")
     new_id = conn.execute(
         text("""INSERT INTO core.course_attempt
@@ -206,7 +233,7 @@ def add_history(body: HistoryIn, p: Student, conn: Conn) -> HistoryOut:
             "code": code,
             "name": body.course_name.strip(),
             "cr": body.credit_units,
-            "term": body.term_label,
+            "term": term_label,
             "ins": body.instructor,
             "sec": body.section,
             "st": st,
@@ -224,7 +251,7 @@ def add_history(body: HistoryIn, p: Student, conn: Conn) -> HistoryOut:
         course_name=body.course_name.strip(),
         credit_units=body.credit_units,
         final_grade=grade,
-        term_label=body.term_label,
+        term_label=term_label,
         status=st,
         source="student_entered",
     )
@@ -237,13 +264,22 @@ class GpaOut(BaseModel):
     policy_confirmed: bool = Field(description="false while KCST's grading policy is a placeholder")
 
 
-@router.get("/gpa", response_model=GpaOut)
+@router.get(
+    "/gpa",
+    response_model=GpaOut,
+    responses={
+        409: {
+            "description": "GPA cannot be computed yet; detail.code is retake_policy_open, "
+            "term_order_unknown, missing_credits or unknown_grade"
+        }
+    },
+)
 def get_gpa(p: Student, conn: Conn) -> GpaOut:
     policy = grading_policy()
     rows = conn.execute(
         text("""SELECT a.id, coalesce(c.code, a.manual_course_code) AS code,
                        coalesce(c.credit_units, a.manual_credit_units) AS credits,
-                       a.final_grade_symbol AS grade, t.starts_on, a.created_at
+                       a.final_grade_symbol AS grade, t.starts_on, a.manual_term_label
                 FROM core.course_attempt a
                 LEFT JOIN core.course c ON c.id = a.course_id
                 LEFT JOIN core.term t ON t.id = a.term_id
@@ -251,13 +287,24 @@ def get_gpa(p: Student, conn: Conn) -> GpaOut:
                   AND a.final_grade_symbol IS NOT NULL"""),
         {"u": p.user_id},
     ).all()
-    terms = sorted({r.starts_on or date.min for r in rows})
-    order = {d: i for i, d in enumerate(terms)}
+    missing = [r.code for r in rows if r.credits is None]
+    if missing:  # REQ-038: missing data is never treated as zero
+        raise _conflict("missing_credits", "Add credit units for: " + ", ".join(sorted(missing)))
+    if unknown := sorted({r.grade for r in rows if r.grade not in policy.scale}):
+        raise _conflict("unknown_grade", "Grades not in the current grading policy: " + ", ".join(unknown))
+    keys = {r.id: _term_key(r.starts_on, r.manual_term_label) for r in rows}
+    per_course: dict[str, list[tuple[int, int] | None]] = {}
+    for r in rows:
+        per_course.setdefault(r.code, []).append(keys[r.id])
+    if any(len(ks) > 1 and None in ks for ks in per_course.values()):
+        raise _conflict("term_order_unknown", "A repeated course has a semester that cannot be ordered")
+    ordered = sorted({k for k in keys.values() if k is not None})
+    rank = {k: i + 1 for i, k in enumerate(ordered)}
     attempts = [
         Attempt(
             course_code=r.code,
-            credits=Decimal(r.credits or 0),
-            term_order=order[r.starts_on or date.min],
+            credits=Decimal(r.credits),
+            term_order=rank[k] if (k := keys[r.id]) is not None else 0,
             grade=r.grade,
             attempt_id=str(r.id),
         )
@@ -266,7 +313,7 @@ def get_gpa(p: Student, conn: Conn) -> GpaOut:
     try:
         res = cumulative_gpa(policy, attempts)
     except PolicyError as e:
-        raise HTTPException(status.HTTP_409_CONFLICT, detail=str(e)) from None
+        raise _conflict("retake_policy_open", str(e)) from None
     return GpaOut(
         gpa=res.gpa, gpa_credits=res.gpa_credits, earned_credits=res.earned_credits, policy_confirmed=policy.confirmed
     )

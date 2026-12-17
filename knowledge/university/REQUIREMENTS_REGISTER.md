@@ -34,3 +34,4 @@ Nothing here is invented. OPEN items block only the features listed; development
 - A2 Placeholder 4.0 grade scale for development only.
 - A3 Students may self-enter data; official data overrides when available.
 - A4 Arabic is the default locale.
+- A5 Semester labels are "<Fall|Spring|Summer> <year>" (Arabic equivalents accepted), ordered Spring < Summer < Fall within a year. KCST naming OPEN (Q-ACAD-10).

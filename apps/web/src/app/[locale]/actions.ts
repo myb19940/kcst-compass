@@ -6,7 +6,7 @@ import { redirect } from "@/i18n/navigation";
 import { api, ApiError } from "@/lib/api";
 import { devSignIn, signOut } from "@/lib/session";
 
-export type FormState = { error?: "duplicate" | "invalid" | "generic"; ok?: boolean };
+export type FormState = { error?: "duplicate" | "invalid" | "inMyCourses" | "generic"; ok?: boolean };
 
 const val = (f: FormData, k: string) => {
   const v = String(f.get(k) ?? "").trim();
@@ -14,7 +14,7 @@ const val = (f: FormData, k: string) => {
 };
 
 function failure(e: unknown): FormState {
-  if (e instanceof ApiError && e.status === 409) return { error: "duplicate" };
+  if (e instanceof ApiError && e.status === 409) return { error: e.code === "in_my_courses" ? "inMyCourses" : "duplicate" };
   if (e instanceof ApiError && e.status === 422) return { error: "invalid" };
   return { error: "generic" };
 }

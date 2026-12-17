@@ -670,6 +670,9 @@
             },
             "description": "Successful Response"
           },
+          "409": {
+            "description": "GPA cannot be computed yet; detail.code is retake_policy_open, term_order_unknown, missing_credits or unknown_grade"
+          },
           "422": {
             "content": {
               "application/json": {

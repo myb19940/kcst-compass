@@ -44,3 +44,18 @@ def test_dev_secret_refused_in_production() -> None:
     with pytest.raises(HTTPException) as e:
         decode_token(make_token("x"), s)
     assert e.value.status_code == 401
+
+
+def test_dev_secret_refused_outside_dev_environments() -> None:
+    """T-013 #2: a misspelt environment name must not enable dev tokens."""
+    import pytest
+    from compass_api.auth import decode_token
+    from compass_api.settings import Settings
+    from conftest import DEV_SECRET
+    from fastapi import HTTPException
+    from pydantic import SecretStr
+
+    for env, secret in (("prod", DEV_SECRET), ("staging", DEV_SECRET), ("test", "short-secret")):
+        s = Settings(environment=env, jwt_dev_secret=SecretStr(secret), jwt_jwks_url=None)
+        with pytest.raises(HTTPException):
+            decode_token(make_token("x", secret=secret), s)

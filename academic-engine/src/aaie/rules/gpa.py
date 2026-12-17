@@ -16,7 +16,7 @@ from __future__ import annotations
 from collections import defaultdict
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
-from decimal import Decimal
+from decimal import ROUND_CEILING, Decimal
 
 from aaie.rules.policy import GradingPolicy, PolicyError, RetakePolicy
 
@@ -148,4 +148,6 @@ def required_for_target(
         return TargetResult(None, reached)
     need = (target * (cur.gpa_credits + remaining_gpa_credits) - cur.quality_points) / remaining_gpa_credits
     need = max(need, ZERO)
-    return TargetResult(policy.round_gpa(need), need <= policy.max_grade_points)
+    # Round UP: a rounded-down requirement could leave the student just short of the target.
+    q = Decimal(1).scaleb(-policy.gpa_decimals)
+    return TargetResult(need.quantize(q, rounding=ROUND_CEILING), need <= policy.max_grade_points)

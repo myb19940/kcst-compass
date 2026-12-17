@@ -33,7 +33,11 @@ export type HistoryItem = {
 export type Gpa = { gpa: string | null; gpa_credits: string; earned_credits: string; policy_confirmed: boolean };
 
 export class ApiError extends Error {
-  constructor(public status: number, public detail: string) {
+  constructor(
+    public status: number,
+    public detail: string,
+    public code?: string,
+  ) {
     super(`API ${status}: ${detail}`);
   }
 }
@@ -50,11 +54,17 @@ export async function api<T>(path: string, init: RequestInit = {}): Promise<T> {
   });
   if (!res.ok) {
     let detail = res.statusText;
+    let code: string | undefined;
     try {
       const body = (await res.json()) as { detail?: unknown };
-      detail = typeof body.detail === "string" ? body.detail : JSON.stringify(body.detail);
+      if (typeof body.detail === "string") detail = body.detail;
+      else if (body.detail && typeof body.detail === "object" && "code" in body.detail) {
+        const d = body.detail as { code: string; message?: string };
+        code = d.code;
+        detail = d.message ?? d.code;
+      } else detail = JSON.stringify(body.detail);
     } catch {}
-    throw new ApiError(res.status, detail);
+    throw new ApiError(res.status, detail, code);
   }
   return (await res.json()) as T;
 }
