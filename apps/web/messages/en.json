@@ -10,7 +10,10 @@
     "gpa": "GPA",
     "signOut": "Sign out",
     "language": "العربية",
-    "theme": "Theme"
+    "theme": "Theme",
+    "plan": "Study plan",
+    "timetable": "Timetable",
+    "calendar": "Academic calendar"
   },
   "home": {
     "hello": "Hello, {name}",
@@ -39,7 +42,8 @@
     "details": "Details",
     "empty": "No courses yet.",
     "duplicate": "This course is already in My Courses.",
-    "invalid": "Check the course code and name."
+    "invalid": "Check the course code and name.",
+    "catalogHint": "Start typing to pick a KCST course"
   },
   "history": {
     "title": "Academic History",
@@ -48,9 +52,9 @@
     "term": "Semester",
     "empty": "No past courses recorded yet.",
     "duplicate": "This course is already recorded for that semester.",
-    "invalid": "Check the details. Use an official grade symbol and a semester like Fall 2024.",
+    "invalid": "Check the details. Use an official grade symbol and a semester like Fall 2025-26.",
     "inMyCourses": "This course is in My Courses. Record its final grade there.",
-    "termHint": "e.g. Fall 2024"
+    "termHint": "e.g. Fall 2025-26"
   },
   "gpa": {
     "title": "GPA",
@@ -74,5 +78,90 @@
   "common": {
     "save": "Save",
     "error": "Something went wrong. Try again."
+  },
+  "calendar": {
+    "title": "Academic calendar",
+    "source": "From the official KCST Academic Calendar 2025-26. Dates may change by government or university decision.",
+    "nextTerm": "Next semester",
+    "nextTermNote": "Taken from the published timetable. The 2026-27 calendar has not been added yet.",
+    "year": "Academic year {year}",
+    "until": "Until {date}",
+    "season": {
+      "fall": "Fall",
+      "spring": "Spring",
+      "summer": "Summer"
+    },
+    "category": {
+      "admission": "Admission",
+      "advising": "Advising",
+      "break": "Break",
+      "deadline": "Deadline",
+      "exams": "Exams",
+      "finance": "Scholarships",
+      "grades": "Grades",
+      "graduation": "Graduation",
+      "holiday": "Holiday",
+      "other": "Other",
+      "registration": "Registration",
+      "term": "Classes"
+    },
+    "disclaimer": "Arabic event titles are our translation until KCST provides official ones."
+  },
+  "timetable": {
+    "title": "Course timetable",
+    "source": "Official KCST timetable. Check the registration portal before you register.",
+    "noTimetable": "No timetable has been published yet.",
+    "term": "Semester",
+    "search": "Course, title or instructor",
+    "searchHint": "e.g. EE201 or Physics",
+    "day": "Day",
+    "anyDay": "Any day",
+    "show": "Show",
+    "count": "{courses} courses, {sections} sections",
+    "section": "Section",
+    "type": "Type",
+    "when": "Days and times",
+    "room": "Room",
+    "instructor": "Instructor",
+    "tba": "To be announced",
+    "component": {
+      "lecture": "Lecture",
+      "lab": "Lab",
+      "tutorial": "Tutorial"
+    }
+  },
+  "plan": {
+    "title": "Study plan",
+    "total": "{credits} credits in total",
+    "derived": "(sum of the group minimums; KCST has not stated the total)",
+    "provisional": "Completed courses are marked using the provisional grading scale until KCST confirms its official policy.",
+    "group": {
+      "foundation": "Foundation",
+      "basic_sci_math_req": "Basic Science and Mathematics (Required)",
+      "basic_sci_math_elec": "Basic Science and Mathematics (Elective)",
+      "lang_soc_bus_req": "Languages, Social Science and Business (Required)",
+      "lang_soc_bus_elec": "Languages, Social Science and Business (Elective)",
+      "gen_eng_req": "Engineering (Required)",
+      "gen_eng_elec": "Engineering (Elective)"
+    },
+    "kind": {
+      "foundation": "Depends on placement",
+      "required": "Required",
+      "elective": "Elective",
+      "general": "General"
+    },
+    "minCredits": "at least {credits} credits",
+    "doneCredits": "{done} of {min} done",
+    "code": "Code",
+    "name": "Course",
+    "credits": "Credits",
+    "requires": "Requires",
+    "status": "Status",
+    "done": "Done",
+    "inProgress": "This semester",
+    "prerequisite": "Prerequisite",
+    "corequisite": "Corequisite (take before or with)",
+    "coreqShort": "with",
+    "source": "From the KCST registration study-plan page (plan v_all). \"A / B\" means either course."
   }
 }

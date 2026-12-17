@@ -1,0 +1,155 @@
+# Electronics and Communications Engineering (major code "EC"), plan "v_all".
+# Source: KCST registration study-plan page (document AR/14, version 01, dated 01/08/2023, status Active),
+#         uploaded by the owner 2026-12-17. Transcribed by reading the page; personal fields on the page were ignored.
+# Status: CONFIRMED from an official KCST document, but transcribed manually: double-check against the original.
+# Notation: prereqs is a list of AND-ed items; "A|B" means A OR B. Credits as printed.
+program: EC
+plan: v_all
+source: knowledge/university/sources/README.md#3-study-plan-page
+groups:
+  - code: foundation
+    kind: foundation
+    name_en: Foundation
+    note: All Foundation courses carry 0 credits on the plan. Which ones a student must take depends on placement (OPEN, Q-ACAD-03).
+    courses:
+      - {code: CS001, name: Introduction to Information Technology, credits: 0}
+      - {code: IT001, name: Computer Skills, credits: 0}
+      - {code: IT002, name: Introduction to Information Technology, credits: 0}
+      - {code: LA001, name: Pre-Foundation English, credits: 0}
+      - {code: LA002, name: Foundation English Level II, credits: 0}
+      - {code: LA003, name: Foundation English Level III, credits: 0}
+      - {code: MA002, name: Foundation Mathematics Level II, credits: 0}
+      - {code: MA003, name: Foundation Mathematics Level III, credits: 0}
+      - {code: PH002, name: Foundation Physics Level II, credits: 0}
+      - {code: PH003, name: Foundation Physics Level III, credits: 0}
+  - code: basic_sci_math_req
+    kind: required
+    name_en: Basic Science and Mathematics (Required)
+    min_credits: 26
+    courses:
+      - {code: MA101, name: Mathematics I, credits: 3}
+      - {code: MA102, name: Mathematics II, credits: 3, prereqs: [MA101]}
+      - {code: MA203, name: Linear Algebra, credits: 3}
+      - {code: MA204, name: Engineering Mathematics, credits: 3, prereqs: [MA102]}
+      - {code: MA301, name: Probability and Statistics, credits: 3, prereqs: [MA102]}
+      - {code: MA302, name: Ordinary Differential Equations, credits: 3, prereqs: [MA102]}
+      - {code: PH101, name: Physics I, credits: 4}
+      - {code: PH102, name: Physics II, credits: 4, prereqs: [PH101]}
+  - code: basic_sci_math_elec
+    kind: elective
+    name_en: Basic Science and Mathematics (Elective)
+    min_credits: 6
+    courses:
+      - {code: BI201, name: Introduction to Modern Biology, credits: 3}
+      - {code: CH101, name: Physical Chemistry, credits: 3}
+      - {code: MA111, name: Discrete Mathematics, credits: 3}
+      - {code: MA213, name: Computational Linear Algebra, credits: 3, prereqs: [MA203]}
+      - {code: MA315, name: Operations Research, credits: 3, prereqs: [MA301]}
+      - {code: MA316, name: Complex Variables, credits: 3, prereqs: [MA203, MA204]}
+      - {code: MA318, name: Numerical Methods for Engineers, credits: 3, prereqs: [MA203, MA204]}
+      - {code: MA340, name: Abstract Algebra, credits: 3, prereqs: [MA203]}
+      - {code: MA350, name: Topology and Functional Analysis, credits: 3, prereqs: [MA203]}
+      - {code: PH103, name: Solid State Physics, credits: 3, prereqs: [PH102]}
+      - {code: PH201, name: Modern Physics for Engineers, credits: 3, prereqs: [PH102, MA102], coreqs: [MA203]}
+      - {code: PH301, name: Solid State Physics and Devices, credits: 3, prereqs: ["PH201|PH103"]}
+  - code: lang_soc_bus_req
+    kind: required
+    name_en: Languages, Social Science and Business Studies (Required)
+    min_credits: 18
+    courses:
+      - {code: BM111, name: Introduction to Management, credits: 3}
+      - {code: BM227, name: Leadership Competencies for Engineers, credits: 3, prereqs: [BM111]}
+      - {code: BM301, name: Innovation and Entrepreneurship, credits: 3, prereqs: [BM111]}
+      - {code: LA101, name: English I, credits: 3}
+      - {code: LA103, name: English II, credits: 3, prereqs: [LA101]}
+      - {code: SS111, name: Introduction to Economics, credits: 3}
+  - code: lang_soc_bus_elec
+    kind: elective
+    name_en: Languages, Social Science and Business Studies (Elective)
+    min_credits: 12
+    courses:
+      - {code: BM201, name: Financial and Managerial Accounting, credits: 3, prereqs: [MA101]}
+      - {code: BM223, name: Managing Human Resources, credits: 3, prereqs: [BM111]}
+      - {code: BM228, name: Strategic Management, credits: 3, prereqs: [BM111]}
+      - {code: BM229, name: Project Management, credits: 3, prereqs: [BM111]}
+      - {code: BM230, name: Introduction to Industrial Management, credits: 3, prereqs: [BM111]}
+      - {code: BM231, name: Introduction to Project Management, credits: 3}
+      - {code: BM300, name: International Business, credits: 3}
+      - {code: BM323, name: Digital Marketing, credits: 3, prereqs: ["BM111|BM202"]}
+      - {code: BM421, name: Business Marketing & Sales, credits: 3, prereqs: [BM111, BM227]}
+      - {code: LA102, name: Arabic I, credits: 3}
+      - {code: LA111, name: Business English I, credits: 3, prereqs: [LA101]}
+      - {code: LA201, name: English for Engineers, credits: 3, prereqs: [LA101]}
+      - {code: SS101, name: History of Arab Civilization, credits: 3}
+      - {code: SS104, name: History of Kuwait, credits: 3}
+      - {code: SS212, name: Macroeconomics, credits: 3, prereqs: [SS111]}
+      - {code: SS221, name: Introduction to Psychology, credits: 3}
+      - {code: SS231, name: Philosophy and Ethics, credits: 3}
+      - {code: SS306, name: Economics of Digital Business, credits: 3, prereqs: [SS111]}
+      - {code: SS332, name: Philosophy of Science, credits: 3}
+  - code: gen_eng_req
+    kind: required
+    name_en: General Engineering (Required)
+    min_credits: 73
+    note: >-
+      The listed courses add up to 77 credits but the group requires 73. CS101 accepts "CS100 OR CE100", so CE100 (3)
+      and CS100 (4) are probably alternatives (77 - 4 = 73). This is an inference: confirm with KCST (Q-ACAD-11).
+    courses:
+      - {code: CE100, name: Introduction to Computer Systems, credits: 3}
+      - {code: CE212, name: Digital Logic Design, credits: 4, prereqs: ["CS101|CE110"]}
+      - {code: CE222, name: Computer Architecture, credits: 4, prereqs: [CE212]}
+      - {code: CS100, name: Introduction to Computing, credits: 4}
+      - {code: CS101, name: Introduction to Computers and Programming, credits: 4, prereqs: ["CS100|CE100"]}
+      - {code: CS112, name: Data Abstraction and Object-Oriented Programming, credits: 4, prereqs: [CS101]}
+      - {code: EE101, name: Introduction to Electrical Engineering, credits: 4}
+      - {code: EE112, name: Electronic Instrumentation, credits: 3, prereqs: ["EE102|EE101"]}
+      - {code: EE201, name: Signals and Systems, credits: 4, prereqs: [MA102]}
+      - {code: EE211, name: Circuit Theory, credits: 4, prereqs: ["EE101|EE102"]}
+      - {code: EE212, name: Digital Electronics, credits: 4, prereqs: ["EE101|EE102"]}
+      - {code: EE312, name: Electronic Devices and Systems, credits: 4, prereqs: [EE212]}
+      - {code: EE341, name: Communication Systems, credits: 4, prereqs: [EE201]}
+      - {code: EE342, name: Data Communications, credits: 4, prereqs: [EE201, MA301]}
+      - {code: EE351, name: Control Systems and Instrumentation, credits: 4, prereqs: [EE201]}
+      - {code: EE352, name: Digital Communications, credits: 4, prereqs: ["EE344|EE341"]}
+      - {code: EE365, name: Power Electronics, credits: 3, prereqs: [EE112, EE312]}
+      - {code: EE491, name: "Major Project, Part I", credits: 4, coreqs: ["EE352|EE365", GE480]}
+      - {code: EE492, name: "Major Project, Part II", credits: 6, prereqs: [EE491]}
+      - {code: GE480, name: "Ethical, Legal and Professional Issues for Engineers", credits: 2}
+  - code: gen_eng_elec
+    kind: elective
+    name_en: General Engineering (Elective)
+    min_credits: 9
+    courses:
+      - {code: CE334, name: Computer Network Protocols and Applications, credits: 3, prereqs: [CE222]}
+      - {code: CE376, name: Mobile Applications Development, credits: 3, prereqs: [CS203]}
+      - {code: CE420, name: Advanced Computer Architecture, credits: 3, prereqs: [CE222]}
+      - {code: CE421, name: Embedded Systems, credits: 3, prereqs: [CE222]}
+      - {code: CS193, name: Software Tools, credits: 3}
+      - {code: CS201, name: Critical Thinking and Problem Solving, credits: 2}
+      - {code: CS301, name: Numerical and Scientific, credits: 3, prereqs: [CS203, MA302]}
+      - {code: CS333, name: Computer Network Systems and Protocols, credits: 3, prereqs: [CE222]}
+      - {code: CS391, name: Software Engineering, credits: 3, prereqs: [CS371]}
+      - {code: EE360, name: Introduction to Satellite Engineering, credits: 3, prereqs: [EE201]}
+      - {code: EE362, name: Electromagnetic Waves and ..., credits: 3, prereqs: [PH102, MA204], note: title truncated on the page}
+      - {code: EE363, name: Analog and Mixed Analog Integrated Circuit Design, credits: 3, prereqs: [EE312]}
+      - {code: EE401, name: Self Study, credits: 2}
+      - {code: EE402, name: Minor Project, credits: 3}
+      - {code: EE403, name: Minor Project, credits: 2}
+      - {code: EE404, name: Minor Project, credits: 1}
+      - {code: EE410, name: Digital Signal Processing, credits: 3, prereqs: [EE201]}
+      - {code: EE420, name: "VLSI Design, Tools and ...", credits: 3, prereqs: [EE212], note: title truncated on the page}
+      - {code: EE441, name: Wireless Communications, credits: 3, prereqs: [EE352]}
+      - {code: EE442, name: Optical Communications, credits: 3, prereqs: ["EE341|EE344"]}
+      - {code: EE443, name: Wireless Networks and Protocols, credits: 3, prereqs: ["EE344|EE341"]}
+      - {code: EE444, name: Information Theory, credits: 3, prereqs: ["EE341|EE344"]}
+      - {code: EE451, name: Image Processing, credits: 3, prereqs: [EE410]}
+      - {code: EE452, name: Mechatronics, credits: 3, prereqs: [EE312, EE351]}
+      - {code: EE453, name: Robotic and Automation, credits: 3, prereqs: [EE351]}
+      - {code: EE467, name: RF Microelectronics, credits: 3, prereqs: [EE363]}
+      - {code: EE470, name: Advanced Photovoltaics, credits: 3, prereqs: [EE365]}
+      - {code: EE481, name: Medical Electronics, credits: 3, prereqs: [EE312, EE201]}
+      - {code: GE491, name: Selected Topic in General Engineering I, credits: 1}
+      - {code: GE492, name: Selected Topic in General Engineering II, credits: 2}
+# Derived (not printed as a total on the page): 26 + 6 + 18 + 12 + 73 + 9 = 144 credits. Confirm (Q-ACAD-08).
+derived_total_credits: 144
+referenced_but_not_listed: [CE110, CS203, CS371, EE102, EE344, BM202]

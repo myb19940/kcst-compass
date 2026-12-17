@@ -108,3 +108,12 @@ def people(engine: Engine) -> dict[str, uuid.UUID]:
             )
     ids["tag"] = tag  # type: ignore[assignment]
     return ids
+
+
+@pytest.fixture(scope="session")
+def reference(engine: Engine, people: dict[str, uuid.UUID]) -> None:
+    """Official KCST reference data (public documents in knowledge/), loaded the same way as in deployment."""
+    from compass_api.reference_data import load_all
+
+    with engine.begin() as conn:
+        load_all(conn, UNI)

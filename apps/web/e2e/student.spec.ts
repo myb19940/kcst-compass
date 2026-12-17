@@ -61,3 +61,43 @@ test("signed-out visitors are sent to sign-in", async ({ page }) => {
   await page.goto("/en/gpa");
   await expect(page).toHaveURL(/\/en\/login$/);
 });
+
+test("academic calendar shows official KCST dates in both languages", async ({ page }) => {
+  await signIn(page, "en");
+  await page.goto("/en/calendar");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Academic calendar");
+  await expect(page.getByText("Final exams for all students").first()).toBeVisible();
+  await expect(page.getByText("Spring 2026-27")).toBeVisible();
+  await expect(page.getByText("invigilation")).toHaveCount(0); // staff-only rows are hidden from students
+  await page.goto("/ar/calendar");
+  await expect(page.getByText("الاختبارات النهائية لجميع الطلبة").first()).toBeVisible();
+});
+
+test("timetable search finds sections with days, times and rooms", async ({ page }) => {
+  await signIn(page, "en");
+  await page.goto("/en/timetable");
+  await page.getByLabel("Course, title or instructor").fill("BM111");
+  await page.getByRole("button", { name: "Show" }).click();
+  await expect(page).toHaveURL(/q=BM111/);
+  const card = page.locator("section", { hasText: "BM111 · Introduction to Management" });
+  await expect(card).toBeVisible();
+  await expect(card.getByText("F-212").first()).toBeVisible();
+  await expect(card.getByText("Monday").first()).toBeVisible();
+});
+
+test("study plan lists the ECE groups with prerequisites", async ({ page }) => {
+  await signIn(page, "en");
+  await page.goto("/en/plan");
+  await expect(page.getByText("Electronics and Communications Engineering")).toBeVisible();
+  await expect(page.getByText("Engineering (Required)")).toBeVisible();
+  const row = page.getByRole("row", { name: /^MA102 Mathematics II/ });
+  await expect(row).toContainText("MA101");
+});
+
+test("picking a catalog code fills the course name", async ({ page }) => {
+  await signIn(page, "en");
+  await page.goto("/en/history");
+  await page.locator('input[name="course_code"]').fill("MA101");
+  await expect(page.locator('input[name="course_name"]')).toHaveValue("Mathematics I");
+  await expect(page.locator('input[name="credit_units"]')).toHaveValue("3");
+});

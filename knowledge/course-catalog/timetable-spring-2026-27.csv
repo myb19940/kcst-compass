@@ -1,0 +1,853 @@
+course_code,component,course_title,section,day,start,end,room,instructor,seats_1,seats_2,seats_3,source_page
+BM111,lecture,Introduction to Management,1,Monday,09:30,11:00,F-212,Bedour Alboloushi,38,38,38,1
+BM111,lecture,Introduction to Management,1,Wednesday,09:30,11:00,F-212,Bedour Alboloushi,38,38,38,1
+BM111,lecture,Introduction to Management,2,Sunday,11:00,12:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM111,lecture,Introduction to Management,2,Tuesday,11:00,12:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM111,lecture,Introduction to Management,2,Thursday,11:00,12:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM111,lecture,Introduction to Management,3,Sunday,09:00,10:00,F-111,Bedour Alboloushi,38,38,38,1
+BM111,lecture,Introduction to Management,3,Tuesday,09:00,10:00,F-111,Bedour Alboloushi,38,38,38,1
+BM111,lecture,Introduction to Management,3,Thursday,09:00,10:00,F-111,Bedour Alboloushi,38,38,38,1
+BM111,lecture,Introduction to Management,4,Monday,11:00,12:30,F-103,Dusana Schmidt,22,36,36,1
+BM111,lecture,Introduction to Management,4,Wednesday,11:00,12:30,F-103,Dusana Schmidt,22,36,36,1
+BM201,lecture,Financial and Managerial Accounting,3,Sunday,12:00,13:00,H-206,Abdullah AlShammari,38,38,38,1
+BM201,lecture,Financial and Managerial Accounting,3,Tuesday,12:00,13:00,H-206,Abdullah AlShammari,38,38,38,1
+BM201,lecture,Financial and Managerial Accounting,3,Thursday,12:00,13:00,H-206,Abdullah AlShammari,38,38,38,1
+BM223,lecture,Managing Human Resources,1,Monday,14:00,15:30,F-111,Abdulwahab Baroun,9,38,38,1
+BM223,lecture,Managing Human Resources,1,Wednesday,14:00,15:30,F-111,Abdulwahab Baroun,9,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,1,Sunday,08:00,09:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,1,Tuesday,08:00,09:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,1,Thursday,08:00,09:00,F-111,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,2,Monday,14:00,15:30,F-211,Dusana Schmidt,22,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,2,Wednesday,14:00,15:30,F-211,Dusana Schmidt,22,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,3,Sunday,13:00,14:00,F-211,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,3,Tuesday,13:00,14:00,F-211,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,3,Thursday,13:00,14:00,F-211,Abdulwahab Baroun,38,38,38,1
+BM227,lecture,Leadership Competencies for Engineers,4,Sunday,11:00,12:00,F-103,Dusana Schmidt,31,36,36,1
+BM227,lecture,Leadership Competencies for Engineers,4,Tuesday,11:00,12:00,F-103,Dusana Schmidt,31,36,36,1
+BM227,lecture,Leadership Competencies for Engineers,4,Thursday,11:00,12:00,F-103,Dusana Schmidt,31,36,36,1
+BM228,lecture,Strategic Management,1,Sunday,12:00,13:00,H-109,Dusana Schmidt,6,36,36,1
+BM228,lecture,Strategic Management,1,Tuesday,12:00,13:00,H-109,Dusana Schmidt,6,36,36,1
+BM228,lecture,Strategic Management,1,Thursday,12:00,13:00,H-109,Dusana Schmidt,6,36,36,1
+BM231,lecture,Introduction to Project Management,2,Sunday,14:00,15:00,F-106,Bedour Alboloushi,10,32,37,2
+BM231,lecture,Introduction to Project Management,2,Tuesday,14:00,15:00,F-106,Bedour Alboloushi,10,32,37,2
+BM231,lab,Introduction to Project Management,3,Wednesday,14:00,16:00,H-012,Dalal AL-Enezi,10,32,25,2
+BM301,lecture,Innovation and Entrepreneurship,1,Sunday,09:00,10:00,F-112,Abdullah AlShammari,38,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,1,Tuesday,09:00,10:00,F-112,Abdullah AlShammari,38,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,1,Thursday,09:00,10:00,F-112,Abdullah AlShammari,38,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,2,Monday,08:00,09:30,F-106,Hasan Ghura,18,37,37,2
+BM301,lecture,Innovation and Entrepreneurship,2,Wednesday,08:00,09:30,F-106,Hasan Ghura,18,37,37,2
+BM301,lecture,Innovation and Entrepreneurship,3,Sunday,13:00,14:00,F-111,Hasan Ghura,36,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,3,Tuesday,13:00,14:00,F-111,Hasan Ghura,36,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,3,Thursday,13:00,14:00,F-111,Hasan Ghura,36,38,38,2
+BM301,lecture,Innovation and Entrepreneurship,4,Monday,09:30,11:00,F-110,Abdullah AlShammari,37,37,37,2
+BM301,lecture,Innovation and Entrepreneurship,4,Wednesday,09:30,11:00,F-110,Abdullah AlShammari,37,37,37,2
+BM301,lecture,Innovation and Entrepreneurship,5,Monday,11:00,12:30,F-106,Abdullah AlShammari,36,37,37,2
+BM301,lecture,Innovation and Entrepreneurship,5,Wednesday,11:00,12:30,F-106,Abdullah AlShammari,36,37,37,2
+BM323,lecture,Digital Marketing,1,Sunday,14:00,15:00,F-211,Hasan Ghura,9,38,38,2
+BM323,lecture,Digital Marketing,1,Tuesday,14:00,15:00,F-211,Hasan Ghura,9,38,38,2
+BM323,lecture,Digital Marketing,1,Thursday,14:00,15:00,F-211,Hasan Ghura,9,38,38,2
+CE100,lecture,Introduction to Computer Systems,1,Sunday,09:00,10:00,F-202,Tariq Mohedat,30,35,35,2
+CE100,lecture,Introduction to Computer Systems,1,Thursday,09:00,10:00,F-202,Tariq Mohedat,30,35,35,2
+CE100,lecture,Introduction to Computer Systems,2,Sunday,08:00,09:00,F-103,Abdalla Mohamud,32,36,36,2
+CE100,lecture,Introduction to Computer Systems,2,Tuesday,08:00,09:00,F-103,Abdalla Mohamud,32,36,36,2
+CE100,lecture,Introduction to Computer Systems,3,Sunday,14:00,15:00,F-203,Farid Jradi,11,36,36,2
+CE100,lecture,Introduction to Computer Systems,3,Thursday,14:00,15:00,F-203,Farid Jradi,11,36,36,2
+CE100,lecture,Introduction to Computer Systems,4,Sunday,13:00,14:00,F-106,Farid Jradi,26,37,37,2
+CE100,lecture,Introduction to Computer Systems,4,Thursday,13:00,14:00,F-106,Farid Jradi,26,37,37,2
+CE100,lab,Introduction to Computer Systems,1,Wednesday,08:00,10:00,H-004,TBA CSE 3,16,32,25,2
+CE100,lab,Introduction to Computer Systems,2,Monday,14:00,16:00,H-005,Aliah Alotaibi,32,32,25,2
+CE100,lab,Introduction to Computer Systems,3,Monday,12:00,14:00,H-004,TBA CSE 3,30,32,25,2
+CE100,lab,Introduction to Computer Systems,4,Sunday,16:00,18:00,H-012,Aliah Alotaibi,21,32,25,3
+CE100,lab,Introduction to Computer Systems,5,Wednesday,14:00,16:00,,,,0,,3
+CE212,lecture,Digital Logic Design,1,Sunday,08:00,09:00,F-210,Tariq Mohedat,9,37,37,3
+CE212,lecture,Digital Logic Design,1,Tuesday,08:00,09:00,F-210,Tariq Mohedat,9,37,37,3
+CE212,lecture,Digital Logic Design,1,Thursday,08:00,09:00,F-210,Tariq Mohedat,9,37,37,3
+CE212,lecture,Digital Logic Design,2,Sunday,12:00,13:00,F-210,Tariq Mohedat,35,37,37,3
+CE212,lecture,Digital Logic Design,2,Tuesday,12:00,13:00,F-210,Tariq Mohedat,35,37,37,3
+CE212,lecture,Digital Logic Design,2,Thursday,12:00,13:00,F-210,Tariq Mohedat,35,37,37,3
+CE212,lecture,Digital Logic Design,3,Monday,08:00,09:30,F-202,Omer Yusuf Adam Mohamed,26,35,35,3
+CE212,lecture,Digital Logic Design,3,Wednesday,08:00,09:30,F-202,Omer Yusuf Adam Mohamed,26,35,35,3
+CE212,lecture,Digital Logic Design,4,Sunday,11:00,12:00,F-112,Omer Yusuf Adam Mohamed,38,38,38,3
+CE212,lecture,Digital Logic Design,4,Tuesday,11:00,12:00,F-112,Omer Yusuf Adam Mohamed,38,38,38,3
+CE212,lecture,Digital Logic Design,4,Thursday,11:00,12:00,F-112,Omer Yusuf Adam Mohamed,38,38,38,3
+CE212,lecture,Digital Logic Design,5,Sunday,14:00,15:00,F-202,Tariq Mohedat,24,35,35,3
+CE212,lecture,Digital Logic Design,5,Tuesday,14:00,15:00,F-202,Tariq Mohedat,24,35,35,3
+CE212,lecture,Digital Logic Design,5,Thursday,14:00,15:00,F-202,Tariq Mohedat,24,35,35,3
+CE212,lab,Digital Logic Design,1,Thursday,14:00,16:00,F-012,Maha Shabon,14,32,24,3
+CE212,lab,Digital Logic Design,2,Thursday,09:00,11:00,F-012,Maha Shabon,15,32,24,3
+CE212,lab,Digital Logic Design,3,Wednesday,14:00,16:00,F-012,Maha Shabon,26,32,24,3
+CE212,lab,Digital Logic Design,4,Tuesday,13:00,15:00,F-012,Maha Shabon,29,32,24,3
+CE212,lab,Digital Logic Design,5,Monday,15:00,17:00,F-012,Maha Shabon,16,32,24,3
+CE212,lab,Digital Logic Design,6,Monday,13:00,15:00,F-012,Maha Shabon,32,32,24,3
+CE222,lecture,Computer Architecture,1,Monday,08:00,09:30,F-110,Priya Nikhil Babu,10,37,37,3
+CE222,lecture,Computer Architecture,1,Wednesday,08:00,09:30,F-110,Priya Nikhil Babu,10,37,37,3
+CE222,lecture,Computer Architecture,2,Sunday,13:00,14:00,F-212,Tariq Mohedat,37,38,38,3
+CE222,lecture,Computer Architecture,2,Tuesday,13:00,14:00,F-212,Tariq Mohedat,37,38,38,3
+CE222,lecture,Computer Architecture,2,Thursday,13:00,14:00,F-212,Tariq Mohedat,37,38,38,3
+CE222,lecture,Computer Architecture,3,Monday,09:30,11:00,F-210,Priya Nikhil Babu,36,37,37,4
+CE222,lecture,Computer Architecture,3,Wednesday,09:30,11:00,F-210,Priya Nikhil Babu,36,37,37,4
+CE222,lecture,Computer Architecture,4,Monday,14:00,15:30,F-103,Priya Nikhil Babu,21,36,36,4
+CE222,lecture,Computer Architecture,4,Wednesday,14:00,15:30,F-103,Priya Nikhil Babu,21,36,36,4
+CE222,lecture,Computer Architecture,5,Sunday,12:00,13:00,H-106,Priya Nikhil Babu,38,38,38,4
+CE222,lecture,Computer Architecture,5,Tuesday,12:00,13:00,H-106,Priya Nikhil Babu,38,38,38,4
+CE222,lecture,Computer Architecture,5,Thursday,12:00,13:00,H-106,Priya Nikhil Babu,38,38,38,4
+CE222,lab,Computer Architecture,1,Sunday,09:00,11:00,F-012,TBA CSE 2,19,32,24,4
+CE222,lab,Computer Architecture,2,Tuesday,11:00,13:00,F-012,TBA CSE 2,21,32,24,4
+CE222,lab,Computer Architecture,3,Tuesday,09:00,11:00,F-012,TBA CSE 2,21,32,24,4
+CE222,lab,Computer Architecture,4,Thursday,11:00,13:00,F-012,TBA CSE 2,17,32,24,4
+CE222,lab,Computer Architecture,5,Tuesday,16:00,18:00,F-012,Aliah Alotaibi,32,32,24,4
+CE222,lab,Computer Architecture,6,Sunday,14:00,16:00,F-012,Aliah Alotaibi,32,32,24,4
+CE421,lecture,Embedded Systems,1,Tuesday,08:00,09:00,F-112,Abdullatif Baba,19,38,38,4
+CE421,lecture,Embedded Systems,1,Thursday,08:00,09:00,F-112,Abdullatif Baba,19,38,38,4
+CE421,lecture,Embedded Systems,2,Tuesday,14:00,15:00,F-111,Abdullatif Baba,38,38,38,4
+CE421,lecture,Embedded Systems,2,Thursday,14:00,15:00,F-111,Abdullatif Baba,38,38,38,4
+CE421,lecture,Embedded Systems,3,Sunday,09:00,10:00,H-207,Abdullatif Baba,38,38,38,4
+CE421,lecture,Embedded Systems,3,Tuesday,09:00,10:00,H-207,Abdullatif Baba,38,38,38,4
+CE421,lab,Embedded Systems,1,Sunday,11:00,13:00,F-012,TBA CSE 2,31,32,24,4
+CE421,lab,Embedded Systems,2,Wednesday,10:00,12:00,F-012,TBA CSE 2,16,32,24,4
+CE421,lab,Embedded Systems,3,Monday,11:00,13:00,F-012,TBA CSE 2,32,32,24,4
+CE421,lab,Embedded Systems,4,Monday,09:00,11:00,F-012,TBA CSE 2,16,32,24,5
+CE444,lecture,Robotics and Simulations,1,Monday,09:30,11:00,F-103,Abdullatif Baba,13,36,36,5
+CE444,lecture,Robotics and Simulations,1,Wednesday,09:30,11:00,F-103,Abdullatif Baba,13,36,36,5
+CE444,lecture,Robotics and Simulations,2,Sunday,12:00,13:00,,,,0,,5
+CE444,lecture,Robotics and Simulations,2,Tuesday,12:00,13:00,,,,0,,5
+CE444,lecture,Robotics and Simulations,2,Thursday,12:00,13:00,,,,0,,5
+CS101,lecture,Introduction to Computers and Programming,1,Monday,08:00,09:30,F-203,Lekshmi Devi,28,36,36,5
+CS101,lecture,Introduction to Computers and Programming,1,Wednesday,08:00,09:30,F-203,Lekshmi Devi,28,36,36,5
+CS101,lecture,Introduction to Computers and Programming,3,Monday,09:30,11:00,F-211,Farid Jradi,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,3,Wednesday,09:30,11:00,F-211,Farid Jradi,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,4,Sunday,14:00,15:00,F-112,Huda Alrashidi,37,38,38,5
+CS101,lecture,Introduction to Computers and Programming,4,Tuesday,14:00,15:00,F-112,Huda Alrashidi,37,38,38,5
+CS101,lecture,Introduction to Computers and Programming,4,Thursday,14:00,15:00,F-112,Huda Alrashidi,37,38,38,5
+CS101,lecture,Introduction to Computers and Programming,5,Sunday,10:00,11:00,J-017 A,Farid Jradi,38,38,45,5
+CS101,lecture,Introduction to Computers and Programming,5,Tuesday,10:00,11:00,J-017 A,Farid Jradi,38,38,45,5
+CS101,lecture,Introduction to Computers and Programming,5,Thursday,10:00,11:00,J-017 A,Farid Jradi,38,38,45,5
+CS101,lecture,Introduction to Computers and Programming,6,Monday,09:30,11:00,H-106,Seraj Fayyad,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,6,Wednesday,09:30,11:00,H-106,Seraj Fayyad,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,7,Sunday,10:00,11:00,F-202,Lekshmi Devi,35,35,35,5
+CS101,lecture,Introduction to Computers and Programming,7,Tuesday,10:00,11:00,F-202,Lekshmi Devi,35,35,35,5
+CS101,lecture,Introduction to Computers and Programming,7,Thursday,10:00,11:00,F-202,Lekshmi Devi,35,35,35,5
+CS101,lecture,Introduction to Computers and Programming,8,Sunday,13:00,14:00,H-207,Abdalla Mohamud,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,8,Tuesday,13:00,14:00,H-207,Abdalla Mohamud,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,8,Thursday,13:00,14:00,H-207,Abdalla Mohamud,38,38,38,5
+CS101,lecture,Introduction to Computers and Programming,9,Monday,14:00,15:30,F-203,Lekshmi Devi,32,36,36,5
+CS101,lecture,Introduction to Computers and Programming,9,Wednesday,14:00,15:30,F-203,Lekshmi Devi,32,36,36,5
+CS101,lecture,Introduction to Computers and Programming,10,Monday,15:30,17:00,H-106,Omar Khattab,2,38,38,5
+CS101,lecture,Introduction to Computers and Programming,10,Wednesday,15:30,17:00,H-106,Omar Khattab,2,38,38,5
+CS101,lab,Introduction to Computers and Programming,1,Sunday,14:00,16:00,H-007,TBA CSE 1,32,32,25,5
+CS101,lab,Introduction to Computers and Programming,2,Monday,12:00,14:00,C-002,Farah Alotaibi,32,32,30,5
+CS101,lab,Introduction to Computers and Programming,3,Thursday,08:00,10:00,C-004,Farah Alotaibi,32,32,30,5
+CS101,lab,Introduction to Computers and Programming,4,Tuesday,08:00,10:00,H-007,Farah Alotaibi,32,32,25,6
+CS101,lab,Introduction to Computers and Programming,5,Thursday,12:00,14:00,C-002,Farah Alotaibi,32,32,30,6
+CS101,lab,Introduction to Computers and Programming,6,Tuesday,12:00,14:00,H-005,Farah Alotaibi,32,32,25,6
+CS101,lab,Introduction to Computers and Programming,7,Sunday,08:00,10:00,H-004,TBA CSE 1,28,32,25,6
+CS101,lab,Introduction to Computers and Programming,8,Sunday,11:00,13:00,H-012,Farah Alotaibi,32,32,25,6
+CS101,lab,Introduction to Computers and Programming,9,Wednesday,14:00,16:00,C-004,TBA CSE 1,32,32,30,6
+CS101,lab,Introduction to Computers and Programming,10,Thursday,15:00,17:00,H-012,Abdalla Mohamud,2,32,25,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,1,Sunday,09:00,10:00,,,,0,,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,1,Tuesday,09:00,10:00,,,,0,,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,1,Thursday,09:00,10:00,,,,0,,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,2,Monday,11:00,12:30,F-206,Mohamad Hoda,37,37,37,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,2,Wednesday,11:00,12:30,F-206,Mohamad Hoda,37,37,37,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,3,Sunday,08:00,09:00,F-211,Mohammed Naji,36,38,38,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,3,Tuesday,08:00,09:00,F-211,Mohammed Naji,36,38,38,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,3,Thursday,08:00,09:00,F-211,Mohammed Naji,36,38,38,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,4,Monday,08:00,09:30,,,,0,,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,4,Wednesday,08:00,09:30,,,,0,,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,5,Monday,09:30,11:00,F-206,Mohammed Naji,32,37,37,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,5,Wednesday,09:30,11:00,F-206,Mohammed Naji,32,37,37,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,6,Sunday,13:00,14:00,H-206,Mohammed Naji,38,38,38,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,6,Tuesday,13:00,14:00,H-206,Mohammed Naji,38,38,38,6
+CS112,lecture,Data Abstraction and Object-Oriented Programming,6,Thursday,13:00,14:00,H-206,Mohammed Naji,38,38,38,6
+CS112,lab,Data Abstraction and Object-Oriented Programming,1,Sunday,14:00,16:00,C-002,TBA CSE 3,32,32,30,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,2,Monday,10:00,12:00,,,,0,,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,3,Sunday,12:00,14:00,C-002,TBA CSE 3,13,32,30,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,4,Tuesday,10:00,12:00,H-005,TBA CSE 3,32,32,25,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,5,Tuesday,14:00,16:00,H-012,TBA CSE 3,27,32,25,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,6,Thursday,12:00,14:00,H-004,Aliah Alotaibi,19,32,25,7
+CS112,lab,Data Abstraction and Object-Oriented Programming,7,Monday,09:00,11:00,C-004,TBA CSE 3,20,32,30,7
+CS203,lecture,Data Structures and Objects,1,Monday,08:00,09:30,,,,0,,7
+CS203,lecture,Data Structures and Objects,1,Wednesday,08:00,09:30,,,,0,,7
+CS203,lecture,Data Structures and Objects,2,Monday,14:00,15:30,F-112,Murad Khan,23,38,38,7
+CS203,lecture,Data Structures and Objects,2,Wednesday,14:00,15:30,F-112,Murad Khan,23,38,38,7
+CS203,lecture,Data Structures and Objects,3,Sunday,10:00,11:00,F-210,Murad Khan,37,37,37,7
+CS203,lecture,Data Structures and Objects,3,Tuesday,10:00,11:00,F-210,Murad Khan,37,37,37,7
+CS203,lecture,Data Structures and Objects,3,Thursday,10:00,11:00,F-210,Murad Khan,37,37,37,7
+CS203,lecture,Data Structures and Objects,4,Sunday,15:00,16:00,F-111,Hasan Kazan,38,38,38,7
+CS203,lecture,Data Structures and Objects,4,Tuesday,15:00,16:00,F-111,Hasan Kazan,38,38,38,7
+CS203,lecture,Data Structures and Objects,4,Thursday,15:00,16:00,F-111,Hasan Kazan,38,38,38,7
+CS203,lecture,Data Structures and Objects,5,Monday,11:00,12:30,F-211,Farid Jradi,19,38,38,7
+CS203,lecture,Data Structures and Objects,5,Wednesday,11:00,12:30,F-211,Farid Jradi,19,38,38,7
+CS203,lab,Data Structures and Objects,1,Monday,11:00,13:00,C-004,Zainab Abouelhassan,32,32,30,7
+CS203,lab,Data Structures and Objects,2,Tuesday,11:00,13:00,C-004,Zainab Abouelhassan,19,32,30,8
+CS203,lab,Data Structures and Objects,3,Sunday,12:00,14:00,C-004,Zainab Abouelhassan,27,32,30,8
+CS203,lab,Data Structures and Objects,4,Wednesday,10:00,12:00,H-005,TBA CSE 3,9,32,25,8
+CS203,lab,Data Structures and Objects,5,Thursday,14:00,16:00,H-007,Priya Nikhil Babu,24,32,25,8
+CS203,lab,Data Structures and Objects,6,Tuesday,12:00,14:00,C-002,TBA CSE 3,6,32,30,8
+CS322,lecture,Operating Systems,1,Sunday,14:00,15:00,,,,0,,8
+CS322,lecture,Operating Systems,1,Tuesday,14:00,15:00,,,,0,,8
+CS322,lecture,Operating Systems,1,Thursday,14:00,15:00,,,,0,,8
+CS322,lecture,Operating Systems,2,Sunday,09:00,10:00,H-107,Lekshmi Devi,38,38,38,8
+CS322,lecture,Operating Systems,2,Tuesday,09:00,10:00,H-107,Lekshmi Devi,38,38,38,8
+CS322,lecture,Operating Systems,2,Thursday,09:00,10:00,H-107,Lekshmi Devi,38,38,38,8
+CS322,lecture,Operating Systems,3,Monday,11:00,12:30,F-210,Ehtesham Najmul Hassan,31,37,37,8
+CS322,lecture,Operating Systems,3,Wednesday,11:00,12:30,F-210,Ehtesham Najmul Hassan,31,37,37,8
+CS322,lecture,Operating Systems,4,Monday,09:30,11:00,F-112,Ehtesham Najmul Hassan,17,38,38,8
+CS322,lecture,Operating Systems,4,Wednesday,09:30,11:00,F-112,Ehtesham Najmul Hassan,17,38,38,8
+CS322,lecture,Operating Systems,5,Sunday,08:00,09:00,F-202,Omer Yusuf Adam Mohamed,21,35,35,8
+CS322,lecture,Operating Systems,5,Tuesday,08:00,09:00,F-202,Omer Yusuf Adam Mohamed,21,35,35,8
+CS322,lecture,Operating Systems,5,Thursday,08:00,09:00,F-202,Omer Yusuf Adam Mohamed,21,35,35,8
+CS322,lab,Operating Systems,1,Sunday,12:00,14:00,H-004,Lekshmi Devi,21,32,25,8
+CS322,lab,Operating Systems,2,Tuesday,10:00,12:00,C-002,Farah Alotaibi,19,32,30,8
+CS322,lab,Operating Systems,3,Thursday,10:00,12:00,C-004,Farah Alotaibi,28,32,30,8
+CS322,lab,Operating Systems,4,Thursday,12:00,14:00,C-004,Maha Shabon,20,32,30,8
+CS322,lab,Operating Systems,5,Monday,09:00,11:00,H-012,Maha Shabon,19,32,25,8
+CS333,lecture,Computer Network Systems and Protocols,1,Sunday,12:00,13:00,F-106,Hasan Kazan,37,37,37,9
+CS333,lecture,Computer Network Systems and Protocols,1,Tuesday,12:00,13:00,F-106,Hasan Kazan,37,37,37,9
+CS333,lecture,Computer Network Systems and Protocols,1,Thursday,12:00,13:00,F-106,Hasan Kazan,37,37,37,9
+CS333,lecture,Computer Network Systems and Protocols,2,Monday,11:00,12:30,H-106,Ismaeel Al Ridhawi,30,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,2,Wednesday,11:00,12:30,H-106,Ismaeel Al Ridhawi,30,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,3,Sunday,10:00,11:00,F-211,Hasan Kazan,38,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,3,Tuesday,10:00,11:00,F-211,Hasan Kazan,38,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,3,Thursday,10:00,11:00,F-211,Hasan Kazan,38,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,4,Monday,09:30,11:00,F-111,Ismaeel Al Ridhawi,13,38,38,9
+CS333,lecture,Computer Network Systems and Protocols,4,Wednesday,09:30,11:00,F-111,Ismaeel Al Ridhawi,13,38,38,9
+CS341,lecture,Programming Languages,1,Tuesday,09:00,10:00,,,,0,,9
+CS341,lecture,Programming Languages,1,Thursday,09:00,10:00,,,,0,,9
+CS341,lecture,Programming Languages,2,Sunday,08:00,09:00,F-203,Murad Khan,15,36,36,9
+CS341,lecture,Programming Languages,2,Thursday,08:00,09:00,F-203,Murad Khan,15,36,36,9
+CS341,lab,Programming Languages,1,Tuesday,11:00,13:00,,,,0,,9
+CS341,lab,Programming Languages,2,Wednesday,08:00,10:00,H-007,Zainab Abouelhassan,15,32,25,9
+CS361,lecture,Artificial Intelligence,1,Sunday,10:00,11:00,F-102,Mohammed Naji,15,35,35,9
+CS361,lecture,Artificial Intelligence,1,Thursday,10:00,11:00,F-102,Mohammed Naji,15,35,35,9
+CS361,lecture,Artificial Intelligence,2,Monday,09:30,10:30,,,,0,,9
+CS361,lecture,Artificial Intelligence,2,Wednesday,09:30,10:30,,,,0,,9
+CS361,lab,Artificial Intelligence,1,Thursday,08:00,10:00,H-005,TBA CSE 2,15,32,25,9
+CS361,lab,Artificial Intelligence,2,Thursday,13:00,15:00,,,,0,,9
+CS371,lecture,Databases,1,Sunday,13:00,14:00,F-210,Omar Khattab,30,37,37,9
+CS371,lecture,Databases,1,Tuesday,13:00,14:00,F-210,Omar Khattab,30,37,37,9
+CS371,lecture,Databases,1,Thursday,13:00,14:00,F-210,Omar Khattab,30,37,37,9
+CS371,lecture,Databases,2,Sunday,11:00,12:00,H-206,Hasan Kazan,38,38,38,9
+CS371,lecture,Databases,2,Tuesday,11:00,12:00,H-206,Hasan Kazan,38,38,38,9
+CS371,lecture,Databases,2,Thursday,11:00,12:00,H-206,Hasan Kazan,38,38,38,9
+CS371,lecture,Databases,3,Sunday,14:00,15:00,,,,0,,9
+CS371,lecture,Databases,3,Tuesday,14:00,15:00,,,,0,,9
+CS371,lecture,Databases,3,Thursday,14:00,15:00,,,,0,,9
+CS371,lecture,Databases,4,Monday,11:00,12:30,F-203,Seraj Fayyad,26,36,36,10
+CS371,lecture,Databases,4,Wednesday,11:00,12:30,F-203,Seraj Fayyad,26,36,36,10
+CS371,lab,Databases,1,Wednesday,10:00,12:00,C-004,Zainab Abouelhassan,17,32,30,10
+CS371,lab,Databases,2,Monday,14:00,16:00,H-004,Zainab Abouelhassan,32,32,25,10
+CS371,lab,Databases,3,Thursday,08:00,10:00,H-007,Zainab Abouelhassan,14,32,25,10
+CS371,lab,Databases,4,Tuesday,08:00,10:00,,,,0,,10
+CS371,lab,Databases,5,Sunday,14:00,16:00,H-004,Zainab Abouelhassan,31,32,25,10
+CS373,lecture,Analysis and Design of Algorithms,1,Tuesday,14:00,15:00,,,,0,,10
+CS373,lecture,Analysis and Design of Algorithms,1,Thursday,14:00,15:00,,,,0,,10
+CS373,lecture,Analysis and Design of Algorithms,2,Sunday,12:00,13:00,F-202,Murad Khan,22,35,35,10
+CS373,lecture,Analysis and Design of Algorithms,2,Tuesday,12:00,13:00,F-202,Murad Khan,22,35,35,10
+CS373,lab,Analysis and Design of Algorithms,1,Monday,14:00,16:00,,,,0,,10
+CS373,lab,Analysis and Design of Algorithms,2,Monday,08:00,10:00,H-005,Farah Alotaibi,22,32,25,10
+CS391,lecture,Software Engineering,1,Monday,11:00,12:00,J-017 A,Huda Alrashidi,37,37,45,10
+CS391,lecture,Software Engineering,1,Wednesday,11:00,12:00,J-017 A,Huda Alrashidi,37,37,45,10
+CS391,lecture,Software Engineering,2,Sunday,12:00,13:00,F-206,Omar Khattab,37,37,37,10
+CS391,lecture,Software Engineering,2,Thursday,12:00,13:00,F-206,Omar Khattab,37,37,37,10
+CS391,lecture,Software Engineering,3,Monday,08:00,09:00,F-112,Huda Alrashidi,24,38,38,10
+CS391,lecture,Software Engineering,3,Wednesday,08:00,09:00,F-112,Huda Alrashidi,24,38,38,10
+CS391,lecture,Software Engineering,4,Sunday,15:00,16:00,F-102,Omar Khattab,27,35,35,10
+CS391,lecture,Software Engineering,4,Thursday,15:00,16:00,F-102,Omar Khattab,27,35,35,10
+CS391,lab,Software Engineering,1,Tuesday,11:00,13:00,H-007,Maha Shabon,29,32,25,10
+CS391,lab,Software Engineering,2,Thursday,14:00,16:00,H-004,Aliah Alotaibi,32,32,25,11
+CS391,lab,Software Engineering,3,Wednesday,14:00,16:00,H-005,Aliah Alotaibi,32,32,25,11
+CS391,lab,Software Engineering,4,Tuesday,14:00,16:00,H-007,Aliah Alotaibi,32,32,25,11
+CS413,lecture,Theory of Computation,1,Sunday,12:00,13:00,H-212,Ehtesham Najmul Hassan,17,37,37,11
+CS413,lecture,Theory of Computation,1,Tuesday,12:00,13:00,H-212,Ehtesham Najmul Hassan,17,37,37,11
+CS413,lecture,Theory of Computation,1,Thursday,12:00,13:00,H-212,Ehtesham Najmul Hassan,17,37,37,11
+CS413,lecture,Theory of Computation,2,Sunday,10:00,11:00,F-203,Ehtesham Najmul Hassan,24,36,36,11
+CS413,lecture,Theory of Computation,2,Tuesday,10:00,11:00,F-203,Ehtesham Najmul Hassan,24,36,36,11
+CS413,lecture,Theory of Computation,2,Thursday,10:00,11:00,F-203,Ehtesham Najmul Hassan,24,36,36,11
+CS439,lecture,Information Security,1,Monday,11:00,12:00,F-202,Basil AlOthman,31,35,35,11
+CS439,lecture,Information Security,1,Wednesday,11:00,12:00,F-202,Basil AlOthman,31,35,35,11
+CS439,lecture,Information Security,2,Sunday,13:00,14:00,F-112,Mohamad Hoda,38,38,38,11
+CS439,lecture,Information Security,2,Tuesday,13:00,14:00,F-112,Mohamad Hoda,38,38,38,11
+CS439,lecture,Information Security,3,Sunday,11:00,12:00,F-203,Basil AlOthman,36,36,36,11
+CS439,lecture,Information Security,3,Tuesday,11:00,12:00,F-203,Basil AlOthman,36,36,36,11
+CS439,lecture,Information Security,4,Monday,14:00,15:00,H-106,Basil AlOthman,5,38,38,11
+CS439,lecture,Information Security,4,Wednesday,14:00,15:00,H-106,Basil AlOthman,5,38,38,11
+CS439,lab,Information Security,1,Sunday,11:00,13:00,F-007,TBA CSE 1,29,32,30,11
+CS439,lab,Information Security,2,Monday,13:00,15:00,F-007,TBA CSE 1,32,32,30,11
+CS439,lab,Information Security,3,Thursday,11:00,13:00,F-007,TBA CSE 1,30,32,30,11
+CS439,lab,Information Security,4,Tuesday,15:00,17:00,F-007,TBA CSE 1,19,32,30,11
+CS440,lecture,Cyber Security,1,Tuesday,10:00,11:00,F-112,Mohamad Hoda,38,38,38,11
+CS440,lecture,Cyber Security,1,Thursday,10:00,11:00,F-112,Mohamad Hoda,38,38,38,11
+CS440,lecture,Cyber Security,2,Sunday,09:00,10:00,F-203,Seraj Fayyad,32,36,36,11
+CS440,lecture,Cyber Security,2,Thursday,09:00,10:00,F-203,Seraj Fayyad,32,36,36,11
+CS440,lecture,Cyber Security,3,Monday,08:00,09:00,F-103,Seraj Fayyad,9,36,36,12
+CS440,lecture,Cyber Security,3,Wednesday,08:00,09:00,F-103,Seraj Fayyad,9,36,36,12
+CS440,lab,Cyber Security,1,Tuesday,08:00,10:00,F-007,TBA CSE 1,15,32,30,12
+CS440,lab,Cyber Security,2,Monday,09:00,11:00,F-007,TBA CSE 1,32,32,30,12
+CS440,lab,Cyber Security,3,Wednesday,09:00,11:00,F-007,TBA CSE 1,32,32,30,12
+CS444,lecture,Network Security Operations,1,Sunday,08:00,09:00,H-207,Basil AlOthman,38,38,38,12
+CS444,lecture,Network Security Operations,1,Tuesday,08:00,09:00,H-207,Basil AlOthman,38,38,38,12
+CS444,lecture,Network Security Operations,1,Thursday,08:00,09:00,H-207,Basil AlOthman,38,38,38,12
+CS444,lecture,Network Security Operations,2,Sunday,09:00,10:00,F-211,Basil AlOthman,38,38,38,12
+CS444,lecture,Network Security Operations,2,Tuesday,09:00,10:00,F-211,Basil AlOthman,38,38,38,12
+CS444,lecture,Network Security Operations,2,Thursday,09:00,10:00,F-211,Basil AlOthman,38,38,38,12
+CS461,lecture,Machine Learning,1,Monday,14:00,15:30,F-210,Huda Alrashidi,18,37,37,12
+CS461,lecture,Machine Learning,1,Wednesday,14:00,15:30,F-210,Huda Alrashidi,18,37,37,12
+EE101,lecture,Introduction to Electrical Engineering,1,Monday,08:00,09:30,F-212,Nivin Elgamal,17,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,1,Wednesday,08:00,09:30,F-212,Nivin Elgamal,17,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,2,Sunday,12:00,13:00,H-207,Mohammad Omidi,23,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,2,Tuesday,12:00,13:00,H-207,Mohammad Omidi,23,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,2,Thursday,12:00,13:00,H-207,Mohammad Omidi,23,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,3,Sunday,10:00,11:00,H-206,Nivin Elgamal,35,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,3,Tuesday,10:00,11:00,H-206,Nivin Elgamal,35,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,3,Thursday,10:00,11:00,H-206,Nivin Elgamal,35,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,4,Monday,11:00,12:30,H-206,Nivin Elgamal,38,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,4,Wednesday,11:00,12:30,H-206,Nivin Elgamal,38,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,5,Sunday,11:00,12:00,H-207,Ahmed Arafa,38,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,5,Tuesday,11:00,12:00,H-207,Ahmed Arafa,38,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,5,Thursday,11:00,12:00,H-207,Ahmed Arafa,38,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,6,Monday,09:30,11:00,H-207,Mohammad Omidi,8,38,38,12
+EE101,lecture,Introduction to Electrical Engineering,6,Wednesday,09:30,11:00,H-207,Mohammad Omidi,8,38,38,12
+EE101,lab,Introduction to Electrical Engineering,1,Tuesday,13:00,15:00,C-004,TBA EC 1,27,32,30,12
+EE101,lab,Introduction to Electrical Engineering,2,Monday,13:00,15:00,C-004,Mariam Fawaz,32,32,30,12
+EE101,lab,Introduction to Electrical Engineering,3,Thursday,08:00,10:00,C-002,Mariam Fawaz,17,32,30,13
+EE101,lab,Introduction to Electrical Engineering,4,Sunday,08:00,10:00,C-002,Khalid Sakat,6,32,30,13
+EE101,lab,Introduction to Electrical Engineering,5,Sunday,14:00,16:00,C-004,Mustafa Alhariri,32,32,30,13
+EE101,lab,Introduction to Electrical Engineering,6,Tuesday,08:00,10:00,C-004,TBA EC 1,14,32,30,13
+EE101,lab,Introduction to Electrical Engineering,7,Thursday,14:00,16:00,C-004,TBA EC 1,10,32,30,13
+EE101,lab,Introduction to Electrical Engineering,8,Thursday,16:00,18:00,C-002,Khalid Sakat,21,32,30,13
+EE112,lecture,Electronic Instrumentation,1,Monday,14:00,15:00,F-202,Ahmed Arafa,32,35,35,13
+EE112,lecture,Electronic Instrumentation,1,Wednesday,14:00,15:00,F-202,Ahmed Arafa,32,35,35,13
+EE112,lecture,Electronic Instrumentation,2,Monday,11:00,12:00,,,,0,,13
+EE112,lecture,Electronic Instrumentation,2,Wednesday,11:00,12:00,,,,0,,13
+EE112,lab,Electronic Instrumentation,1,Wednesday,08:00,10:00,,,,0,,13
+EE112,lab,Electronic Instrumentation,2,Thursday,14:00,16:00,C-002,Mustafa Alhariri,32,32,30,13
+EE201,lecture,Signals and Systems,1,Sunday,09:00,10:00,F-103,Basem Abdelaziz,33,36,36,13
+EE201,lecture,Signals and Systems,1,Tuesday,09:00,10:00,F-103,Basem Abdelaziz,33,36,36,13
+EE201,lecture,Signals and Systems,1,Thursday,09:00,10:00,F-103,Basem Abdelaziz,33,36,36,13
+EE201,lecture,Signals and Systems,2,Sunday,12:00,13:00,H-205,Basem Abdelaziz,29,37,37,13
+EE201,lecture,Signals and Systems,2,Tuesday,12:00,13:00,H-205,Basem Abdelaziz,29,37,37,13
+EE201,lecture,Signals and Systems,2,Thursday,12:00,13:00,H-205,Basem Abdelaziz,29,37,37,13
+EE201,lecture,Signals and Systems,3,Monday,14:00,15:30,H-206,Chandika Wavegedara,38,38,38,13
+EE201,lecture,Signals and Systems,3,Wednesday,14:00,15:30,H-206,Chandika Wavegedara,38,38,38,13
+EE201,lecture,Signals and Systems,4,Sunday,08:00,09:00,,,,0,,13
+EE201,lecture,Signals and Systems,4,Tuesday,08:00,09:00,,,,0,,13
+EE201,lecture,Signals and Systems,4,Thursday,08:00,09:00,,,,0,,13
+EE201,lecture,Signals and Systems,5,Sunday,10:00,11:00,F-111,Mohammad Omidi,38,38,38,13
+EE201,lecture,Signals and Systems,5,Tuesday,10:00,11:00,F-111,Mohammad Omidi,38,38,38,13
+EE201,lecture,Signals and Systems,5,Thursday,10:00,11:00,F-111,Mohammad Omidi,38,38,38,13
+EE201,lab,Signals and Systems,1,Monday,11:00,13:00,H-012,Mariam Fawaz,32,32,25,14
+EE201,lab,Signals and Systems,2,Wednesday,09:00,11:00,H-012,Khalid Sakat,30,32,25,14
+EE201,lab,Signals and Systems,3,Sunday,10:00,12:00,H-004,Khalid Sakat,13,32,25,14
+EE201,lab,Signals and Systems,4,Thursday,14:00,16:00,H-005,Khalid Sakat,32,32,25,14
+EE201,lab,Signals and Systems,5,Tuesday,15:00,17:00,C-002,Mustafa Alhariri,31,32,30,14
+EE211,lecture,Circuit Theory,1,Monday,11:00,12:30,H-205,Ahmed Arafa,11,37,37,14
+EE211,lecture,Circuit Theory,1,Wednesday,11:00,12:30,H-205,Ahmed Arafa,11,37,37,14
+EE211,lecture,Circuit Theory,2,Sunday,12:00,13:00,F-212,Ahmed Arafa,30,38,38,14
+EE211,lecture,Circuit Theory,2,Tuesday,12:00,13:00,F-212,Ahmed Arafa,30,38,38,14
+EE211,lecture,Circuit Theory,2,Thursday,12:00,13:00,F-212,Ahmed Arafa,30,38,38,14
+EE211,lecture,Circuit Theory,3,Sunday,13:00,14:00,,,,0,,14
+EE211,lecture,Circuit Theory,3,Tuesday,13:00,14:00,,,,0,,14
+EE211,lecture,Circuit Theory,3,Thursday,13:00,14:00,,,,0,,14
+EE211,lab,Circuit Theory,1,Wednesday,14:00,16:00,C-002,Khalid Sakat,13,32,30,14
+EE211,lab,Circuit Theory,2,Wednesday,09:00,11:00,C-002,Mariam Fawaz,18,32,30,14
+EE211,lab,Circuit Theory,3,Monday,15:00,17:00,C-002,Mariam Fawaz,10,32,30,14
+EE212,lecture,Digital Electronics,1,Sunday,13:00,14:00,H-205,Zied Bouida,30,37,37,14
+EE212,lecture,Digital Electronics,1,Tuesday,13:00,14:00,H-205,Zied Bouida,30,37,37,14
+EE212,lecture,Digital Electronics,1,Thursday,13:00,14:00,H-205,Zied Bouida,30,37,37,14
+EE212,lab,Digital Electronics,1,Thursday,10:00,12:00,C-002,Mariam Fawaz,30,32,30,14
+EE312,lecture,Electronic Devices and Systems,1,Monday,09:30,11:00,H-206,Murugappan Murugappan,12,38,38,14
+EE312,lecture,Electronic Devices and Systems,1,Wednesday,09:30,11:00,H-206,Murugappan Murugappan,12,38,38,14
+EE312,lecture,Electronic Devices and Systems,2,Sunday,13:00,14:00,F-110,Murugappan Murugappan,26,37,37,14
+EE312,lecture,Electronic Devices and Systems,2,Tuesday,13:00,14:00,F-110,Murugappan Murugappan,26,37,37,14
+EE312,lecture,Electronic Devices and Systems,2,Thursday,13:00,14:00,F-110,Murugappan Murugappan,26,37,37,14
+EE312,lab,Electronic Devices and Systems,1,Tuesday,11:00,13:00,F-004,Khalid Sakat,31,32,24,15
+EE312,lab,Electronic Devices and Systems,2,Thursday,08:00,10:00,F-004,Khalid Sakat,7,32,24,15
+EE341,lecture,Communication Systems,1,Sunday,08:00,09:00,F-212,Mohammad Omidi,4,38,38,15
+EE341,lecture,Communication Systems,1,Tuesday,08:00,09:00,F-212,Mohammad Omidi,4,38,38,15
+EE341,lecture,Communication Systems,1,Thursday,08:00,09:00,F-212,Mohammad Omidi,4,38,38,15
+EE341,lecture,Communication Systems,2,Monday,11:00,12:30,H-207,Julian Webber,31,38,38,15
+EE341,lecture,Communication Systems,2,Wednesday,11:00,12:30,H-207,Julian Webber,31,38,38,15
+EE341,lab,Communication Systems,1,Sunday,13:00,15:00,F-005,Roselin Raju,16,32,24,15
+EE341,lab,Communication Systems,2,Thursday,09:00,11:00,F-005,Roselin Raju,19,32,24,15
+EE342,lecture,Data Communications,1,Sunday,13:00,14:00,F-202,Abolfazl Mehbod Niya,21,35,35,15
+EE342,lecture,Data Communications,1,Tuesday,13:00,14:00,F-202,Abolfazl Mehbod Niya,21,35,35,15
+EE342,lecture,Data Communications,1,Thursday,13:00,14:00,F-202,Abolfazl Mehbod Niya,21,35,35,15
+EE342,lecture,Data Communications,2,Sunday,10:00,11:00,H-207,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,2,Tuesday,10:00,11:00,H-207,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,2,Thursday,10:00,11:00,H-207,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,3,Sunday,09:00,10:00,H-109,Chandika Wavegedara,20,36,36,15
+EE342,lecture,Data Communications,3,Tuesday,09:00,10:00,H-109,Chandika Wavegedara,20,36,36,15
+EE342,lecture,Data Communications,3,Thursday,09:00,10:00,H-109,Chandika Wavegedara,20,36,36,15
+EE342,lecture,Data Communications,4,Sunday,11:00,12:00,F-212,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,4,Tuesday,11:00,12:00,F-212,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,4,Thursday,11:00,12:00,F-212,Julian Webber,38,38,38,15
+EE342,lecture,Data Communications,5,Monday,08:00,09:30,,,,0,,15
+EE342,lecture,Data Communications,5,Wednesday,08:00,09:30,,,,0,,15
+EE342,lab,Data Communications,1,Tuesday,14:00,16:00,H-005,Roselin Raju,32,32,25,15
+EE342,lab,Data Communications,2,Tuesday,08:00,10:00,H-004,Roselin Raju,8,32,25,15
+EE342,lab,Data Communications,3,Wednesday,14:00,16:00,H-004,Roselin Raju,20,32,25,15
+EE342,lab,Data Communications,4,Wednesday,10:00,12:00,F-005,Roselin Raju,11,32,24,15
+EE342,lab,Data Communications,5,Monday,14:00,16:00,F-005,Roselin Raju,23,32,24,16
+EE342,lab,Data Communications,6,Monday,09:00,11:00,H-004,Roselin Raju,23,32,25,16
+EE351,lecture,Control Systems and Instrumentation,1,Sunday,09:00,10:00,F-106,Mohamed Abdallah Trabelsi,28,37,37,16
+EE351,lecture,Control Systems and Instrumentation,1,Tuesday,09:00,10:00,F-106,Mohamed Abdallah Trabelsi,28,37,37,16
+EE351,lecture,Control Systems and Instrumentation,1,Thursday,09:00,10:00,F-106,Mohamed Abdallah Trabelsi,28,37,37,16
+EE351,lecture,Control Systems and Instrumentation,2,Sunday,12:00,13:00,F-110,Mohamed Abdallah Trabelsi,15,37,37,16
+EE351,lecture,Control Systems and Instrumentation,2,Tuesday,12:00,13:00,F-110,Mohamed Abdallah Trabelsi,15,37,37,16
+EE351,lecture,Control Systems and Instrumentation,2,Thursday,12:00,13:00,F-110,Mohamed Abdallah Trabelsi,15,37,37,16
+EE351,lab,Control Systems and Instrumentation,1,Thursday,10:00,12:00,H-005,Khalid Sakat,17,32,25,16
+EE351,lab,Control Systems and Instrumentation,2,Tuesday,14:00,16:00,H-004,Khalid Sakat,26,32,25,16
+EE352,lecture,Digital Communications,1,Sunday,10:00,11:00,F-212,Chandika Wavegedara,38,38,38,16
+EE352,lecture,Digital Communications,1,Tuesday,10:00,11:00,F-212,Chandika Wavegedara,38,38,38,16
+EE352,lecture,Digital Communications,1,Thursday,10:00,11:00,F-212,Chandika Wavegedara,38,38,38,16
+EE352,lecture,Digital Communications,2,Monday,11:00,12:30,F-110,Chandika Wavegedara,17,37,37,16
+EE352,lecture,Digital Communications,2,Wednesday,11:00,12:30,F-110,Chandika Wavegedara,17,37,37,16
+EE352,lab,Digital Communications,1,Thursday,11:00,13:00,F-005,Roselin Raju,32,32,24,16
+EE352,lab,Digital Communications,2,Tuesday,11:00,13:00,F-005,Roselin Raju,23,32,24,16
+EE360,lecture,Introduction to Satellite Engineering,1,Monday,11:00,12:30,F-212,Abolfazl Mehbod Niya,24,38,38,16
+EE360,lecture,Introduction to Satellite Engineering,1,Wednesday,11:00,12:30,F-212,Abolfazl Mehbod Niya,24,38,38,16
+EE365,lecture,Power Electronics,2,Sunday,08:00,09:00,F-102,Mohamed Abdallah Trabelsi,27,35,35,16
+EE365,lecture,Power Electronics,2,Tuesday,08:00,09:00,F-102,Mohamed Abdallah Trabelsi,27,35,35,16
+EE365,lab,Power Electronics,1,Wednesday,14:00,16:00,F-004,Mustafa Alhariri,12,32,24,16
+EE365,lab,Power Electronics,2,Monday,14:00,16:00,F-004,Mustafa Alhariri,15,32,24,16
+EE410,lecture,Digital Signal Processing,1,Sunday,13:00,14:00,,,,0,,16
+EE410,lecture,Digital Signal Processing,1,Tuesday,13:00,14:00,,,,0,,16
+EE410,lecture,Digital Signal Processing,2,Sunday,10:00,11:00,H-205,Murugappan Murugappan,37,37,37,17
+EE410,lecture,Digital Signal Processing,2,Tuesday,10:00,11:00,H-205,Murugappan Murugappan,37,37,37,17
+EE410,lecture,Digital Signal Processing,3,Sunday,14:00,15:00,H-207,Murugappan Murugappan,38,38,38,17
+EE410,lecture,Digital Signal Processing,3,Tuesday,14:00,15:00,H-207,Murugappan Murugappan,38,38,38,17
+EE410,lecture,Digital Signal Processing,4,Monday,14:00,15:00,H-207,Murugappan Murugappan,28,38,38,17
+EE410,lecture,Digital Signal Processing,4,Wednesday,14:00,15:00,H-207,Murugappan Murugappan,28,38,38,17
+EE410,lab,Digital Signal Processing,1,Tuesday,11:00,13:00,H-012,Mariam Fawaz,32,32,25,17
+EE410,lab,Digital Signal Processing,2,Monday,11:00,13:00,H-007,Mustafa Alhariri,32,32,25,17
+EE410,lab,Digital Signal Processing,3,Wednesday,10:00,12:00,H-007,Mustafa Alhariri,8,32,25,17
+EE410,lab,Digital Signal Processing,4,Thursday,10:00,12:00,H-004,Mustafa Alhariri,17,32,25,17
+EE410,lab,Digital Signal Processing,5,Monday,09:00,11:00,F-005,Mustafa Alhariri,14,32,24,17
+EE441,lecture,Wireless Communications,1,Sunday,14:00,15:00,H-205,Abolfazl Mehbod Niya,29,37,37,17
+EE441,lecture,Wireless Communications,1,Tuesday,14:00,15:00,H-205,Abolfazl Mehbod Niya,29,37,37,17
+EE441,lecture,Wireless Communications,1,Thursday,14:00,15:00,H-205,Abolfazl Mehbod Niya,29,37,37,17
+EE442,lecture,Optical Communications,1,Monday,08:00,09:30,H-207,Basem Abdelaziz,1,38,38,17
+EE442,lecture,Optical Communications,1,Wednesday,08:00,09:30,H-207,Basem Abdelaziz,1,38,38,17
+EE443,lecture,Wireless Networks and Protocols,1,Sunday,09:00,10:00,F-212,Julian Webber,35,38,38,17
+EE443,lecture,Wireless Networks and Protocols,1,Tuesday,09:00,10:00,F-212,Julian Webber,35,38,38,17
+EE443,lecture,Wireless Networks and Protocols,1,Thursday,09:00,10:00,F-212,Julian Webber,35,38,38,17
+EE451,lecture,Image Processing,1,Sunday,14:00,15:00,H-109,Nivin Elgamal,36,36,36,17
+EE451,lecture,Image Processing,1,Thursday,14:00,15:00,H-109,Nivin Elgamal,36,36,36,17
+EE451,lecture,Image Processing,2,Tuesday,11:00,12:00,F-202,Nivin Elgamal,35,35,35,17
+EE451,lecture,Image Processing,2,Thursday,11:00,12:00,F-202,Nivin Elgamal,35,35,35,17
+EE451,lecture,Image Processing,3,Sunday,12:00,13:00,F-112,Nivin Elgamal,38,38,38,17
+EE451,lecture,Image Processing,3,Tuesday,12:00,13:00,F-112,Nivin Elgamal,38,38,38,17
+EE451,lab,Image Processing,1,Sunday,10:00,12:00,C-002,Mariam Fawaz,32,32,30,17
+EE451,lab,Image Processing,2,Sunday,08:00,10:00,H-005,Mariam Fawaz,30,32,25,18
+EE451,lab,Image Processing,3,Tuesday,13:00,15:00,F-005,Mustafa Alhariri,32,32,24,18
+EE451,lab,Image Processing,4,Tuesday,09:00,11:00,H-012,Mariam Fawaz,15,32,25,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",1,Sunday,11:00,12:00,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",1,Tuesday,11:00,12:00,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",3,Monday,11:00,12:00,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",3,Wednesday,11:00,12:00,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",4,Tuesday,09:00,10:00,,,,0,,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",4,Thursday,09:00,10:00,,,,0,,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",5,Monday,09:30,10:30,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",5,Wednesday,09:30,10:30,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",6,Sunday,14:00,15:00,C-101,Zied Bouida,38,38,85,18
+GE480,lecture,"Ethical, Legal and Professional Issues for Engineers",6,Tuesday,14:00,15:00,C-101,Zied Bouida,38,38,85,18
+IT001,lecture,Computer Skills,1,Wednesday,08:00,10:00,H-010,Wael AlKhayri,,32,25,18
+IT001,lab,Computer Skills,1,Monday,10:00,11:00,H-007,Alyaa Alshammari,,32,25,18
+IT002,lecture,Introduction to Information Technology,1,Monday,10:00,12:00,H-010,Wael AlKhayri,,32,25,18
+IT002,lecture,Introduction to Information Technology,2,Monday,14:00,16:00,H-010,Manar Alamat,,32,25,18
+IT002,lecture,Introduction to Information Technology,3,Thursday,10:00,12:00,H-010,Manar Alamat,,32,25,18
+IT002,lecture,Introduction to Information Technology,4,Tuesday,12:00,14:00,H-010,Manar Alamat,,32,25,18
+IT002,lecture,Introduction to Information Technology,5,Tuesday,14:00,16:00,H-010,Wael AlKhayri,,32,25,18
+IT002,lecture,Introduction to Information Technology,6,Sunday,12:00,14:00,H-010,Wael AlKhayri,,32,25,19
+IT002,lecture,Introduction to Information Technology,7,Tuesday,10:00,12:00,H-004,Wael AlKhayri,,32,25,19
+IT002,lecture,Introduction to Information Technology,8,Wednesday,10:00,12:00,H-004,Wael AlKhayri,,32,25,19
+IT002,lecture,Introduction to Information Technology,9,Monday,12:00,14:00,H-010,Manar Alamat,,32,25,19
+IT002,lecture,Introduction to Information Technology,10,Monday,08:00,10:00,H-010,Wael AlKhayri,,32,25,19
+IT002,lecture,Introduction to Information Technology,11,Thursday,08:00,10:00,H-010,Wael AlKhayri,,32,25,19
+IT002,lecture,Introduction to Information Technology,12,Tuesday,10:00,12:00,H-010,Manar Alamat,,32,25,19
+IT002,lecture,Introduction to Information Technology,13,Wednesday,10:00,12:00,H-010,Manar Alamat,,32,25,19
+IT002,lab,Introduction to Information Technology,1,Thursday,10:00,11:00,H-007,Samer Ghozlan,,32,25,19
+IT002,lab,Introduction to Information Technology,2,Sunday,10:00,11:00,H-005,Samer Ghozlan,,32,25,19
+IT002,lab,Introduction to Information Technology,3,Wednesday,09:00,10:00,H-005,Alyaa Alshammari,,32,25,19
+IT002,lab,Introduction to Information Technology,4,Sunday,12:00,13:00,H-005,Alyaa Alshammari,,32,25,19
+IT002,lab,Introduction to Information Technology,5,Sunday,10:00,11:00,H-012,Alyaa Alshammari,,32,25,19
+IT002,lab,Introduction to Information Technology,6,Monday,11:00,12:00,H-004,Samer Ghozlan,,32,25,19
+IT002,lab,Introduction to Information Technology,7,Thursday,12:00,13:00,H-005,Alyaa Alshammari,,32,25,19
+IT002,lab,Introduction to Information Technology,8,Monday,09:00,10:00,H-007,Samer Ghozlan,,32,25,20
+IT002,lab,Introduction to Information Technology,9,Sunday,09:00,10:00,H-012,Alyaa Alshammari,,32,25,20
+IT002,lab,Introduction to Information Technology,10,Wednesday,14:00,15:00,H-007,Samer Ghozlan,,32,25,20
+IT002,lab,Introduction to Information Technology,11,Tuesday,10:00,11:00,H-007,Samer Ghozlan,,32,25,20
+IT002,lab,Introduction to Information Technology,12,Wednesday,09:00,10:00,C-004,Samer Ghozlan,,32,30,20
+IT002,lab,Introduction to Information Technology,13,Monday,11:00,12:00,C-002,Alyaa Alshammari,,32,30,20
+LA002,lecture,Foundation English Level II,1,Sunday,08:00,10:00,H-112,Rakan Al-Qubbaj,,38,38,20
+LA002,lecture,Foundation English Level II,1,Monday,08:00,10:00,H-112,Rakan Al-Qubbaj,,38,38,20
+LA002,lecture,Foundation English Level II,1,Tuesday,08:00,10:00,H-112,Rakan Al-Qubbaj,,38,38,20
+LA002,lecture,Foundation English Level II,1,Thursday,08:00,10:00,H-112,Rakan Al-Qubbaj,,38,38,20
+LA003,lecture,Foundation English Level III,1,Sunday,08:00,10:00,H-105,Huda AbuAisha,,37,37,20
+LA003,lecture,Foundation English Level III,1,Monday,08:00,10:00,H-105,Huda AbuAisha,,37,37,20
+LA003,lecture,Foundation English Level III,1,Tuesday,08:00,10:00,H-105,Huda AbuAisha,,37,37,20
+LA003,lecture,Foundation English Level III,1,Wednesday,08:00,10:00,H-105,Huda AbuAisha,,37,37,20
+LA003,lecture,Foundation English Level III,2,Monday,10:00,12:00,H-107,Huda AbuAisha,,38,38,20
+LA003,lecture,Foundation English Level III,2,Tuesday,10:00,12:00,H-107,Huda AbuAisha,,38,38,20
+LA003,lecture,Foundation English Level III,2,Wednesday,10:00,12:00,H-107,Huda AbuAisha,,38,38,20
+LA003,lecture,Foundation English Level III,2,Thursday,10:00,12:00,H-107,Huda AbuAisha,,38,38,20
+LA003,lecture,Foundation English Level III,3,Sunday,10:00,12:00,H-105,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,3,Monday,10:00,12:00,H-105,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,3,Tuesday,10:00,12:00,H-105,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,3,Wednesday,10:00,12:00,H-105,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,4,Sunday,09:00,11:00,H-209,Lama El Halabi,,36,36,20
+LA003,lecture,Foundation English Level III,4,Tuesday,09:00,11:00,H-209,Lama El Halabi,,36,36,20
+LA003,lecture,Foundation English Level III,4,Wednesday,09:00,11:00,H-209,Lama El Halabi,,36,36,20
+LA003,lecture,Foundation English Level III,4,Thursday,09:00,11:00,H-209,Lama El Halabi,,36,36,20
+LA003,lecture,Foundation English Level III,5,Sunday,12:00,14:00,H-107,Lama El Halabi,,38,38,20
+LA003,lecture,Foundation English Level III,5,Monday,12:00,14:00,H-107,Lama El Halabi,,38,38,20
+LA003,lecture,Foundation English Level III,5,Tuesday,12:00,14:00,H-107,Lama El Halabi,,38,38,20
+LA003,lecture,Foundation English Level III,5,Thursday,12:00,14:00,H-107,Lama El Halabi,,38,38,20
+LA003,lecture,Foundation English Level III,6,Monday,14:00,16:00,F-110,Rakan Al-Qubbaj,,37,37,20
+LA003,lecture,Foundation English Level III,6,Tuesday,14:00,16:00,F-110,Rakan Al-Qubbaj,,37,37,20
+LA003,lecture,Foundation English Level III,6,Wednesday,14:00,16:00,F-110,Rakan Al-Qubbaj,,37,37,20
+LA003,lecture,Foundation English Level III,6,Thursday,14:00,16:00,F-110,Rakan Al-Qubbaj,,37,37,20
+LA003,lecture,Foundation English Level III,7,Monday,14:00,16:00,F-206,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,7,Tuesday,14:00,16:00,F-206,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,7,Wednesday,14:00,16:00,F-206,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,7,Thursday,14:00,16:00,F-206,Fatmah Almansour,,37,37,20
+LA003,lecture,Foundation English Level III,8,Sunday,12:00,14:00,H-105,Yasmeen Alabdullah,,37,37,20
+LA003,lecture,Foundation English Level III,8,Monday,12:00,14:00,H-105,Yasmeen Alabdullah,,37,37,20
+LA003,lecture,Foundation English Level III,8,Tuesday,12:00,14:00,H-105,Yasmeen Alabdullah,,37,37,20
+LA003,lecture,Foundation English Level III,8,Thursday,12:00,14:00,H-105,Yasmeen Alabdullah,,37,37,20
+LA003,lecture,Foundation English Level III,9,Sunday,10:00,12:00,H-112,Anwar Al Naser,,38,38,21
+LA003,lecture,Foundation English Level III,9,Monday,10:00,12:00,H-112,Anwar Al Naser,,38,38,21
+LA003,lecture,Foundation English Level III,9,Tuesday,10:00,12:00,H-112,Anwar Al Naser,,38,38,21
+LA003,lecture,Foundation English Level III,9,Wednesday,10:00,12:00,H-112,Anwar Al Naser,,38,38,21
+LA003,lecture,Foundation English Level III,10,Sunday,10:00,12:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,10,Tuesday,10:00,12:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,10,Wednesday,10:00,12:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,10,Thursday,10:00,12:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,11,Sunday,14:00,16:00,H-105,Anwar Al Naser,,37,37,21
+LA003,lecture,Foundation English Level III,11,Monday,14:00,16:00,H-105,Anwar Al Naser,,37,37,21
+LA003,lecture,Foundation English Level III,11,Tuesday,14:00,16:00,H-105,Anwar Al Naser,,37,37,21
+LA003,lecture,Foundation English Level III,11,Wednesday,14:00,16:00,H-105,Anwar Al Naser,,37,37,21
+LA003,lecture,Foundation English Level III,12,Sunday,08:00,10:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,12,Monday,08:00,10:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,12,Tuesday,08:00,10:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,12,Thursday,08:00,10:00,H-208,Yasmeen Alabdullah,,35,35,21
+LA003,lecture,Foundation English Level III,13,Sunday,14:00,16:00,H-208,Rawan lkandari,,35,35,21
+LA003,lecture,Foundation English Level III,13,Monday,14:00,16:00,H-208,Rawan lkandari,,35,35,21
+LA003,lecture,Foundation English Level III,13,Tuesday,14:00,16:00,H-208,Rawan lkandari,,35,35,21
+LA003,lecture,Foundation English Level III,13,Wednesday,14:00,16:00,H-208,Rawan lkandari,,35,35,21
+LA101,lecture,English I,1,Sunday,10:00,11:00,H-212,Ahmed Mahrous,35,37,37,21
+LA101,lecture,English I,1,Tuesday,10:00,11:00,H-212,Ahmed Mahrous,35,37,37,21
+LA101,lecture,English I,1,Thursday,10:00,11:00,H-212,Ahmed Mahrous,35,37,37,21
+LA101,lecture,English I,2,Monday,11:00,12:30,F-112,Ahmed Mahrous,36,38,38,21
+LA101,lecture,English I,2,Wednesday,11:00,12:30,F-112,Ahmed Mahrous,36,38,38,21
+LA101,lecture,English I,3,Monday,08:00,09:30,H-109,Ahmed Mahrous,12,36,36,21
+LA101,lecture,English I,3,Wednesday,08:00,09:30,H-109,Ahmed Mahrous,12,36,36,21
+LA101,lecture,English I,4,Sunday,11:00,12:00,F-206,Ahmed Mahrous,37,37,37,21
+LA101,lecture,English I,4,Tuesday,11:00,12:00,F-206,Ahmed Mahrous,37,37,37,21
+LA101,lecture,English I,4,Thursday,11:00,12:00,F-206,Ahmed Mahrous,37,37,37,21
+LA102,lecture,Arabic I,1,Sunday,09:00,10:00,E-101,Abdullah Al Fadhli,21,38,60,21
+LA102,lecture,Arabic I,1,Tuesday,09:00,10:00,E-101,Abdullah Al Fadhli,21,38,60,21
+LA102,lecture,Arabic I,1,Thursday,09:00,10:00,E-101,Abdullah Al Fadhli,21,38,60,21
+LA102,lecture,Arabic I,2,Sunday,08:00,09:00,E-101,Abdullah Al Fadhli,7,38,60,21
+LA102,lecture,Arabic I,2,Tuesday,08:00,09:00,E-101,Abdullah Al Fadhli,7,38,60,21
+LA102,lecture,Arabic I,2,Thursday,08:00,09:00,E-101,Abdullah Al Fadhli,7,38,60,21
+LA102,lecture,Arabic I,3,Monday,11:00,12:30,E-101,Abdullah Al Fadhli,38,38,60,21
+LA102,lecture,Arabic I,3,Wednesday,11:00,12:30,E-101,Abdullah Al Fadhli,38,38,60,21
+LA102,lecture,Arabic I,4,Sunday,12:00,13:00,E-101,Abdullah Al Fadhli,38,38,60,21
+LA102,lecture,Arabic I,4,Tuesday,12:00,13:00,E-101,Abdullah Al Fadhli,38,38,60,21
+LA102,lecture,Arabic I,4,Thursday,12:00,13:00,E-101,Abdullah Al Fadhli,38,38,60,21
+LA102,lecture,Arabic I,5,Monday,09:30,11:00,E-101,Abdullah Al Fadhli,19,38,60,21
+LA102,lecture,Arabic I,5,Wednesday,09:30,11:00,E-101,Abdullah Al Fadhli,19,38,60,21
+LA103,lecture,English II,1,Sunday,09:00,10:00,H-206,Elzahraa Hassane,38,38,38,21
+LA103,lecture,English II,1,Tuesday,09:00,10:00,H-206,Elzahraa Hassane,38,38,38,21
+LA103,lecture,English II,1,Thursday,09:00,10:00,H-206,Elzahraa Hassane,38,38,38,21
+LA103,lecture,English II,2,Sunday,08:00,09:00,F-110,Ruba Najia,30,37,37,22
+LA103,lecture,English II,2,Tuesday,08:00,09:00,F-110,Ruba Najia,30,37,37,22
+LA103,lecture,English II,2,Thursday,08:00,09:00,F-110,Ruba Najia,30,37,37,22
+LA103,lecture,English II,4,Sunday,12:00,13:00,F-211,Aseel Haider,38,38,38,22
+LA103,lecture,English II,4,Tuesday,12:00,13:00,F-211,Aseel Haider,38,38,38,22
+LA103,lecture,English II,4,Thursday,12:00,13:00,F-211,Aseel Haider,38,38,38,22
+LA103,lecture,English II,5,Sunday,14:00,15:00,H-209,Aseel Haider,27,36,36,22
+LA103,lecture,English II,5,Tuesday,14:00,15:00,H-209,Aseel Haider,27,36,36,22
+LA103,lecture,English II,5,Thursday,14:00,15:00,H-209,Aseel Haider,27,36,36,22
+LA103,lecture,English II,6,Monday,09:30,11:00,H-205,Ruba Najia,37,37,37,22
+LA103,lecture,English II,6,Wednesday,09:30,11:00,H-205,Ruba Najia,37,37,37,22
+LA103,lecture,English II,7,Sunday,11:00,12:00,F-110,Elzahraa Hassane,37,37,37,22
+LA103,lecture,English II,7,Tuesday,11:00,12:00,F-110,Elzahraa Hassane,37,37,37,22
+LA103,lecture,English II,7,Thursday,11:00,12:00,F-110,Elzahraa Hassane,37,37,37,22
+LA103,lecture,English II,8,Sunday,10:00,11:00,F-110,Aseel Haider,37,37,37,22
+LA103,lecture,English II,8,Tuesday,10:00,11:00,F-110,Aseel Haider,37,37,37,22
+LA103,lecture,English II,8,Thursday,10:00,11:00,F-110,Aseel Haider,37,37,37,22
+LA103,lecture,English II,9,Monday,11:00,12:30,H-209,Ruba Najia,36,36,36,22
+LA103,lecture,English II,9,Wednesday,11:00,12:30,H-209,Ruba Najia,36,36,36,22
+LA111,lecture,Business English I,1,Sunday,09:00,10:00,H-106,Ruba Najia,38,38,38,22
+LA111,lecture,Business English I,1,Tuesday,09:00,10:00,H-106,Ruba Najia,38,38,38,22
+LA111,lecture,Business English I,1,Thursday,09:00,10:00,H-106,Ruba Najia,38,38,38,22
+LA111,lecture,Business English I,2,Monday,14:00,15:30,F-212,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,2,Wednesday,14:00,15:30,F-212,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,3,Sunday,08:00,09:00,F-106,Ahmed Mahrous,37,37,37,22
+LA111,lecture,Business English I,3,Tuesday,08:00,09:00,F-106,Ahmed Mahrous,37,37,37,22
+LA111,lecture,Business English I,3,Thursday,08:00,09:00,F-106,Ahmed Mahrous,37,37,37,22
+LA111,lecture,Business English I,5,Sunday,12:00,13:00,H-112,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,5,Tuesday,12:00,13:00,H-112,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,5,Thursday,12:00,13:00,H-112,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,6,Sunday,13:00,14:00,H-106,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,6,Tuesday,13:00,14:00,H-106,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,6,Thursday,13:00,14:00,H-106,Elzahraa Hassane,38,38,38,22
+LA111,lecture,Business English I,7,Sunday,10:00,11:00,H-109,Rakan Al-Qubbaj,36,36,36,22
+LA111,lecture,Business English I,7,Tuesday,10:00,11:00,H-109,Rakan Al-Qubbaj,36,36,36,22
+LA111,lecture,Business English I,7,Thursday,10:00,11:00,H-109,Rakan Al-Qubbaj,36,36,36,22
+LA201,lecture,English for Engineers,1,Sunday,13:00,14:00,H-209,Aseel Haider,36,36,36,22
+LA201,lecture,English for Engineers,1,Tuesday,13:00,14:00,H-209,Aseel Haider,36,36,36,22
+LA201,lecture,English for Engineers,1,Thursday,13:00,14:00,H-209,Aseel Haider,36,36,36,22
+LA201,lecture,English for Engineers,2,Monday,14:00,15:30,H-209,Aseel Haider,30,36,36,22
+LA201,lecture,English for Engineers,2,Wednesday,14:00,15:30,H-209,Aseel Haider,30,36,36,22
+MA002,lecture,Foundation Mathematics Level II,1,Sunday,10:00,11:00,F-206,Nasser Mezher,,37,37,23
+MA002,lecture,Foundation Mathematics Level II,1,Tuesday,10:00,11:00,F-206,Nasser Mezher,,37,37,23
+MA002,lecture,Foundation Mathematics Level II,1,Thursday,10:00,11:00,F-206,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,1,Sunday,13:00,14:00,F-102,Heba Toma,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,1,Tuesday,13:00,14:00,F-102,Heba Toma,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,1,Thursday,13:00,14:00,F-102,Heba Toma,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,2,Sunday,12:00,13:00,F-203,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,2,Tuesday,12:00,13:00,F-203,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,2,Thursday,12:00,13:00,F-203,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,3,Sunday,13:00,14:00,F-103,Nasser Mezher,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,3,Tuesday,13:00,14:00,F-103,Nasser Mezher,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,3,Thursday,13:00,14:00,F-103,Nasser Mezher,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,4,Monday,11:00,12:30,H-109,Nasser Mezher,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,4,Wednesday,11:00,12:30,H-109,Nasser Mezher,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,5,Sunday,09:00,10:00,F-206,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,5,Tuesday,09:00,10:00,F-206,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,5,Thursday,09:00,10:00,F-206,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,6,Sunday,10:00,11:00,H-106,Heba Toma,,32,38,23
+MA003,lecture,Foundation Mathematics Level III,6,Tuesday,10:00,11:00,H-106,Heba Toma,,32,38,23
+MA003,lecture,Foundation Mathematics Level III,6,Thursday,10:00,11:00,H-106,Heba Toma,,32,38,23
+MA003,lecture,Foundation Mathematics Level III,7,Sunday,09:00,10:00,F-110,Heba Toma,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,7,Tuesday,09:00,10:00,F-110,Heba Toma,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,7,Thursday,09:00,10:00,F-110,Heba Toma,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,8,Sunday,11:00,12:00,F-210,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,8,Tuesday,11:00,12:00,F-210,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,8,Thursday,11:00,12:00,F-210,Nasser Mezher,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,9,Monday,08:00,09:30,F-206,Hana Ghatsha,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,9,Wednesday,08:00,09:30,F-206,Hana Ghatsha,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,10,Sunday,08:00,09:00,H-109,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,10,Tuesday,08:00,09:00,H-109,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,10,Thursday,08:00,09:00,H-109,Hana Ghatsha,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,11,Sunday,11:00,12:00,H-108,Hana Ghatsha,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,11,Tuesday,11:00,12:00,H-108,Hana Ghatsha,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,11,Thursday,11:00,12:00,H-108,Hana Ghatsha,,35,35,23
+MA003,lecture,Foundation Mathematics Level III,12,Monday,11:00,12:30,H-212,Heba Toma,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,12,Wednesday,11:00,12:30,H-212,Heba Toma,,37,37,23
+MA003,lecture,Foundation Mathematics Level III,13,Sunday,12:00,13:00,H-209,Heba Toma,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,13,Tuesday,12:00,13:00,H-209,Heba Toma,,36,36,23
+MA003,lecture,Foundation Mathematics Level III,13,Thursday,12:00,13:00,H-209,Heba Toma,,36,36,23
+MA101,lecture,Mathematics I,1,Sunday,09:00,10:00,F-104,Nidale Abi Esber,37,40,40,23
+MA101,lecture,Mathematics I,1,Tuesday,09:00,10:00,F-104,Nidale Abi Esber,37,40,40,23
+MA101,lecture,Mathematics I,1,Thursday,09:00,10:00,F-104,Nidale Abi Esber,37,40,40,23
+MA101,lecture,Mathematics I,2,Monday,08:00,09:30,H-210,Nidale Abi Esber,35,40,40,24
+MA101,lecture,Mathematics I,2,Wednesday,08:00,09:30,H-210,Nidale Abi Esber,35,40,40,24
+MA101,lecture,Mathematics I,3,Sunday,14:00,15:00,F-104,TBA MA 1,37,40,40,24
+MA101,lecture,Mathematics I,3,Tuesday,14:00,15:00,F-104,TBA MA 1,37,40,40,24
+MA101,lecture,Mathematics I,3,Thursday,14:00,15:00,F-104,TBA MA 1,37,40,40,24
+MA102,lecture,Mathematics II,1,Sunday,12:00,13:00,F-104,Ikram AlAttar,40,40,40,24
+MA102,lecture,Mathematics II,1,Tuesday,12:00,13:00,F-104,Ikram AlAttar,40,40,40,24
+MA102,lecture,Mathematics II,1,Thursday,12:00,13:00,F-104,Ikram AlAttar,40,40,40,24
+MA102,lecture,Mathematics II,2,Sunday,13:00,14:00,H-210,TBA MA 1,33,40,40,24
+MA102,lecture,Mathematics II,2,Tuesday,13:00,14:00,H-210,TBA MA 1,33,40,40,24
+MA102,lecture,Mathematics II,2,Thursday,13:00,14:00,H-210,TBA MA 1,33,40,40,24
+MA102,lecture,Mathematics II,3,Monday,08:00,09:30,F-104,Ikram AlAttar,21,40,40,24
+MA102,lecture,Mathematics II,3,Wednesday,08:00,09:30,F-104,Ikram AlAttar,21,40,40,24
+MA102,lecture,Mathematics II,4,Monday,14:00,15:30,H-210,Ali Nabavi,40,40,40,24
+MA102,lecture,Mathematics II,4,Wednesday,14:00,15:30,H-210,Ali Nabavi,40,40,40,24
+MA102,lecture,Mathematics II,5,Sunday,14:00,15:00,H-110,Rabih Ghostine,40,40,40,24
+MA102,lecture,Mathematics II,5,Tuesday,14:00,15:00,H-110,Rabih Ghostine,40,40,40,24
+MA102,lecture,Mathematics II,5,Thursday,14:00,15:00,H-110,Rabih Ghostine,40,40,40,24
+MA102,lecture,Mathematics II,6,Sunday,11:00,12:00,H-210,Nidale Abi Esber,40,40,40,24
+MA102,lecture,Mathematics II,6,Tuesday,11:00,12:00,H-210,Nidale Abi Esber,40,40,40,24
+MA102,lecture,Mathematics II,6,Thursday,11:00,12:00,H-210,Nidale Abi Esber,40,40,40,24
+MA102,lecture,Mathematics II,7,Sunday,10:00,11:00,F-104,Nidale Abi Esber,40,40,40,24
+MA102,lecture,Mathematics II,7,Tuesday,10:00,11:00,F-104,Nidale Abi Esber,40,40,40,24
+MA102,lecture,Mathematics II,7,Thursday,10:00,11:00,F-104,Nidale Abi Esber,40,40,40,24
+MA111,lecture,Discrete Mathematics,1,Sunday,09:00,10:00,H-110,Carlos Martins Da Fonseca,26,40,40,24
+MA111,lecture,Discrete Mathematics,1,Tuesday,09:00,10:00,H-110,Carlos Martins Da Fonseca,26,40,40,24
+MA111,lecture,Discrete Mathematics,1,Thursday,09:00,10:00,H-110,Carlos Martins Da Fonseca,26,40,40,24
+MA111,lecture,Discrete Mathematics,2,Sunday,08:00,09:00,F-204,Carlos Martins Da Fonseca,14,40,40,24
+MA111,lecture,Discrete Mathematics,2,Tuesday,08:00,09:00,F-204,Carlos Martins Da Fonseca,14,40,40,24
+MA111,lecture,Discrete Mathematics,2,Thursday,08:00,09:00,F-204,Carlos Martins Da Fonseca,14,40,40,24
+MA111,lecture,Discrete Mathematics,3,Monday,14:00,15:30,H-110,Muhammad Ilyas,40,40,40,24
+MA111,lecture,Discrete Mathematics,3,Wednesday,14:00,15:30,H-110,Muhammad Ilyas,40,40,40,24
+MA203,lecture,Linear Algebra,1,Monday,08:00,09:30,H-110,Ali Nabavi,40,40,40,24
+MA203,lecture,Linear Algebra,1,Wednesday,08:00,09:30,H-110,Ali Nabavi,40,40,40,24
+MA203,lecture,Linear Algebra,2,Monday,09:30,11:00,H-110,Nidale Abi Esber,40,40,40,24
+MA203,lecture,Linear Algebra,2,Wednesday,09:30,11:00,H-110,Nidale Abi Esber,40,40,40,24
+MA203,lecture,Linear Algebra,3,Sunday,09:00,10:00,F-204,Ikram AlAttar,40,40,40,24
+MA203,lecture,Linear Algebra,3,Tuesday,09:00,10:00,F-204,Ikram AlAttar,40,40,40,24
+MA203,lecture,Linear Algebra,3,Thursday,09:00,10:00,F-204,Ikram AlAttar,40,40,40,24
+MA203,lecture,Linear Algebra,4,Sunday,10:00,11:00,H-210,Ali Nabavi,40,40,40,25
+MA203,lecture,Linear Algebra,4,Tuesday,10:00,11:00,H-210,Ali Nabavi,40,40,40,25
+MA203,lecture,Linear Algebra,4,Thursday,10:00,11:00,H-210,Ali Nabavi,40,40,40,25
+MA203,lecture,Linear Algebra,5,Sunday,15:00,16:00,F-204,TBA MA 1,40,40,40,25
+MA203,lecture,Linear Algebra,5,Tuesday,15:00,16:00,F-204,TBA MA 1,40,40,40,25
+MA203,lecture,Linear Algebra,5,Thursday,15:00,16:00,F-204,TBA MA 1,40,40,40,25
+MA204,lecture,Engineering Mathematics,1,Monday,11:00,12:30,H-110,Ali Nabavi,40,40,40,25
+MA204,lecture,Engineering Mathematics,1,Wednesday,11:00,12:30,H-110,Ali Nabavi,40,40,40,25
+MA204,lecture,Engineering Mathematics,2,Sunday,12:00,13:00,F-204,Muhammad Ilyas,40,40,40,25
+MA204,lecture,Engineering Mathematics,2,Tuesday,12:00,13:00,F-204,Muhammad Ilyas,40,40,40,25
+MA204,lecture,Engineering Mathematics,2,Thursday,12:00,13:00,F-204,Muhammad Ilyas,40,40,40,25
+MA204,lecture,Engineering Mathematics,3,Monday,09:30,11:00,F-104,TBA MA 1,39,40,40,25
+MA204,lecture,Engineering Mathematics,3,Wednesday,09:30,11:00,F-104,TBA MA 1,39,40,40,25
+MA301,lecture,Probability and Statistics,1,Sunday,14:00,15:00,F-204,Muhammad Ilyas,40,40,40,25
+MA301,lecture,Probability and Statistics,1,Tuesday,14:00,15:00,F-204,Muhammad Ilyas,40,40,40,25
+MA301,lecture,Probability and Statistics,1,Thursday,14:00,15:00,F-204,Muhammad Ilyas,40,40,40,25
+MA301,lecture,Probability and Statistics,2,Sunday,13:00,14:00,H-110,Rabih Ghostine,40,40,40,25
+MA301,lecture,Probability and Statistics,2,Tuesday,13:00,14:00,H-110,Rabih Ghostine,40,40,40,25
+MA301,lecture,Probability and Statistics,2,Thursday,13:00,14:00,H-110,Rabih Ghostine,40,40,40,25
+MA301,lecture,Probability and Statistics,3,Monday,11:00,12:30,F-204,TBA MA 1,40,40,40,25
+MA301,lecture,Probability and Statistics,3,Wednesday,11:00,12:30,F-204,TBA MA 1,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,1,Sunday,11:00,12:00,F-204,Ikram AlAttar,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,1,Tuesday,11:00,12:00,F-204,Ikram AlAttar,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,1,Thursday,11:00,12:00,F-204,Ikram AlAttar,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,2,Monday,11:00,12:30,F-104,Carlos Martins Da Fonseca,7,40,40,25
+MA302,lecture,Ordinary Differential Equations,2,Wednesday,11:00,12:30,F-104,Carlos Martins Da Fonseca,7,40,40,25
+MA302,lecture,Ordinary Differential Equations,3,Monday,14:00,15:30,F-104,Rabih Ghostine,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,3,Wednesday,14:00,15:30,F-104,Rabih Ghostine,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,4,Sunday,15:00,16:00,F-104,Muhammad Ilyas,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,4,Tuesday,15:00,16:00,F-104,Muhammad Ilyas,40,40,40,25
+MA302,lecture,Ordinary Differential Equations,4,Thursday,15:00,16:00,F-104,Muhammad Ilyas,40,40,40,25
+MA316,lecture,Complex Variables,1,Monday,08:00,09:30,F-204,Carlos Martins Da Fonseca,28,40,40,25
+MA316,lecture,Complex Variables,1,Wednesday,08:00,09:30,F-204,Carlos Martins Da Fonseca,28,40,40,25
+MA318,lecture,Numerical Methods for Engineers,2,Tuesday,11:00,12:00,H-110,Rabih Ghostine,30,30,40,25
+MA318,lecture,Numerical Methods for Engineers,2,Thursday,11:00,12:00,H-110,Rabih Ghostine,30,30,40,25
+MA318,lab,Numerical Methods for Engineers,1,Monday,10:00,12:00,H-005,Rabih Ghostine,30,30,25,25
+PH002,lecture,Foundation Physics Level II,1,Sunday,11:00,12:00,H-109,Roula Assaad,,36,36,26
+PH002,lecture,Foundation Physics Level II,1,Tuesday,11:00,12:00,H-109,Roula Assaad,,36,36,26
+PH002,lecture,Foundation Physics Level II,1,Thursday,11:00,12:00,H-109,Roula Assaad,,36,36,26
+PH003,lecture,Foundation Physics Level III,1,Sunday,11:00,12:00,F-102,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,1,Tuesday,11:00,12:00,F-102,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,1,Thursday,11:00,12:00,F-102,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,2,Sunday,13:00,14:00,H-109,Ayah Dahash,,36,36,26
+PH003,lecture,Foundation Physics Level III,2,Tuesday,13:00,14:00,H-109,Ayah Dahash,,36,36,26
+PH003,lecture,Foundation Physics Level III,2,Thursday,13:00,14:00,H-109,Ayah Dahash,,36,36,26
+PH003,lecture,Foundation Physics Level III,3,Sunday,12:00,13:00,F-103,Hanya Joudy,,36,36,26
+PH003,lecture,Foundation Physics Level III,3,Tuesday,12:00,13:00,F-103,Hanya Joudy,,36,36,26
+PH003,lecture,Foundation Physics Level III,3,Thursday,12:00,13:00,F-103,Hanya Joudy,,36,36,26
+PH003,lecture,Foundation Physics Level III,4,Monday,14:00,15:30,H-109,Ayah Dahash,,36,36,26
+PH003,lecture,Foundation Physics Level III,4,Wednesday,14:00,15:30,H-109,Ayah Dahash,,36,36,26
+PH003,lecture,Foundation Physics Level III,5,Monday,09:30,11:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,5,Wednesday,09:30,11:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,6,Sunday,11:00,12:00,H-212,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,6,Tuesday,11:00,12:00,H-212,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,6,Thursday,11:00,12:00,H-212,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,7,Monday,11:00,12:30,H-108,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,7,Wednesday,11:00,12:30,H-108,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,8,Sunday,08:00,09:00,F-206,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,8,Tuesday,08:00,09:00,F-206,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,8,Thursday,08:00,09:00,F-206,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,9,Sunday,12:00,13:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,9,Tuesday,12:00,13:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,9,Thursday,12:00,13:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,10,Sunday,09:00,10:00,F-210,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,10,Tuesday,09:00,10:00,F-210,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,10,Thursday,09:00,10:00,F-210,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,11,Sunday,12:00,13:00,H-208,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,11,Tuesday,12:00,13:00,H-208,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,11,Thursday,12:00,13:00,H-208,Ayah Dahash,,35,35,26
+PH003,lecture,Foundation Physics Level III,12,Monday,14:00,15:30,F-106,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,12,Wednesday,14:00,15:30,F-106,Hanya Joudy,,37,37,26
+PH003,lecture,Foundation Physics Level III,13,Sunday,10:00,11:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,13,Tuesday,10:00,11:00,H-108,Roula Assaad,,35,35,26
+PH003,lecture,Foundation Physics Level III,13,Thursday,10:00,11:00,H-108,Roula Assaad,,35,35,26
+PH101,lecture,Physics I,1,Sunday,10:00,11:00,F-204,Lama Saadi,39,40,40,26
+PH101,lecture,Physics I,1,Tuesday,10:00,11:00,F-204,Lama Saadi,39,40,40,26
+PH101,lecture,Physics I,1,Thursday,10:00,11:00,F-204,Lama Saadi,39,40,40,26
+PH101,lecture,Physics I,2,Sunday,09:00,10:00,H-212,Houcine Bouzid,34,37,37,27
+PH101,lecture,Physics I,2,Tuesday,09:00,10:00,H-212,Houcine Bouzid,34,37,37,27
+PH101,lecture,Physics I,2,Thursday,09:00,10:00,H-212,Houcine Bouzid,34,37,37,27
+PH101,lecture,Physics I,3,Sunday,08:00,09:00,F-104,Houcine Bouzid,20,40,40,27
+PH101,lecture,Physics I,3,Tuesday,08:00,09:00,F-104,Houcine Bouzid,20,40,40,27
+PH101,lecture,Physics I,3,Thursday,08:00,09:00,F-104,Houcine Bouzid,20,40,40,27
+PH101,lecture,Physics I,4,Sunday,14:00,15:00,F-102,Sharafudeen Valappil,16,35,35,27
+PH101,lecture,Physics I,4,Tuesday,14:00,15:00,F-102,Sharafudeen Valappil,16,35,35,27
+PH101,lecture,Physics I,4,Thursday,14:00,15:00,F-102,Sharafudeen Valappil,16,35,35,27
+PH101,lab,Physics I,1,Wednesday,08:00,10:00,E-002,Joicy John,8,32,30,27
+PH101,lab,Physics I,2,Tuesday,12:00,14:00,E-002,Joicy John,32,32,30,27
+PH101,lab,Physics I,3,Wednesday,14:00,16:00,E-002,Joicy John,18,32,30,27
+PH101,lab,Physics I,4,Monday,13:00,15:00,E-002,Joicy John,19,32,30,27
+PH101,lab,Physics I,5,Wednesday,10:00,12:00,E-002,Joicy John,32,32,30,27
+PH102,lecture,Physics II,1,Monday,09:30,11:00,H-212,Houcine Bouzid,37,37,37,27
+PH102,lecture,Physics II,1,Wednesday,09:30,11:00,H-212,Houcine Bouzid,37,37,37,27
+PH102,lecture,Physics II,2,Sunday,14:00,15:00,H-212,Lama Saadi,34,37,37,27
+PH102,lecture,Physics II,2,Tuesday,14:00,15:00,H-212,Lama Saadi,34,37,37,27
+PH102,lecture,Physics II,2,Thursday,14:00,15:00,H-212,Lama Saadi,34,37,37,27
+PH102,lecture,Physics II,3,Sunday,09:00,10:00,F-102,Lama Saadi,26,35,35,27
+PH102,lecture,Physics II,3,Tuesday,09:00,10:00,F-102,Lama Saadi,26,35,35,27
+PH102,lecture,Physics II,3,Thursday,09:00,10:00,F-102,Lama Saadi,26,35,35,27
+PH102,lecture,Physics II,4,Sunday,11:00,12:00,F-106,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,4,Tuesday,11:00,12:00,F-106,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,4,Thursday,11:00,12:00,F-106,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,5,Sunday,13:00,14:00,H-212,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,5,Tuesday,13:00,14:00,H-212,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,5,Thursday,13:00,14:00,H-212,Lama Saadi,37,37,37,27
+PH102,lecture,Physics II,6,Sunday,12:00,13:00,F-102,Remya Nair,20,35,35,27
+PH102,lecture,Physics II,6,Tuesday,12:00,13:00,F-102,Remya Nair,20,35,35,27
+PH102,lecture,Physics II,6,Thursday,12:00,13:00,F-102,Remya Nair,20,35,35,27
+PH102,lecture,Physics II,7,Monday,08:00,09:30,F-102,Sharafudeen Valappil,12,35,35,27
+PH102,lecture,Physics II,7,Wednesday,08:00,09:30,F-102,Sharafudeen Valappil,12,35,35,27
+PH102,lecture,Physics II,8,Monday,11:00,12:30,F-102,Nader Shehata,35,35,35,28
+PH102,lecture,Physics II,8,Wednesday,11:00,12:30,F-102,Nader Shehata,35,35,35,28
+PH102,lecture,Physics II,9,Monday,08:00,09:30,,,,0,,28
+PH102,lecture,Physics II,9,Wednesday,08:00,09:30,,,,0,,28
+PH102,lecture,Physics II,10,Monday,14:00,15:30,F-102,Nader Shehata,33,35,35,28
+PH102,lecture,Physics II,10,Wednesday,14:00,15:30,F-102,Nader Shehata,33,35,35,28
+PH102,lecture,Physics II,11,Monday,09:30,11:00,F-102,Sharafudeen Valappil,33,35,35,28
+PH102,lecture,Physics II,11,Wednesday,09:30,11:00,F-102,Sharafudeen Valappil,33,35,35,28
+PH102,lab,Physics II,1,Sunday,12:00,14:00,E-004,Joicy John,32,32,30,28
+PH102,lab,Physics II,2,Tuesday,14:00,16:00,E-004,Joicy John,32,32,30,28
+PH102,lab,Physics II,3,Thursday,14:00,16:00,E-004,Joicy John,32,32,30,28
+PH102,lab,Physics II,4,Sunday,08:00,10:00,E-004,Joicy John,32,32,30,28
+PH102,lab,Physics II,5,Sunday,14:00,16:00,E-004,Joicy John,32,32,30,28
+PH102,lab,Physics II,6,Monday,12:00,14:00,E-004,Remya Nair,32,32,30,28
+PH102,lab,Physics II,7,Tuesday,10:00,12:00,E-004,Remya Nair,20,32,30,28
+PH102,lab,Physics II,8,Thursday,08:00,10:00,E-004,Remya Nair,12,32,30,28
+PH102,lab,Physics II,9,Wednesday,14:00,16:00,E-004,Remya Nair,23,32,30,28
+PH102,lab,Physics II,10,Sunday,10:00,12:00,E-004,Remya Nair,17,32,30,28
+PH102,lab,Physics II,11,Tuesday,08:00,10:00,E-004,Remya Nair,20,32,30,28
+PH102,lab,Physics II,12,Thursday,10:00,12:00,E-004,Remya Nair,20,32,30,29
+PH102,lab,Physics II,13,Monday,14:00,16:00,,,,0,,29
+PH201,lecture,Modern Physics for Engineers,3,Sunday,13:00,14:00,F-206,Sharafudeen Valappil,37,37,37,29
+PH201,lecture,Modern Physics for Engineers,3,Tuesday,13:00,14:00,F-206,Sharafudeen Valappil,37,37,37,29
+PH201,lecture,Modern Physics for Engineers,3,Thursday,13:00,14:00,F-206,Sharafudeen Valappil,37,37,37,29
+PH301,lecture,Solid State Physics and Devices,1,Sunday,11:00,12:00,H-106,Houcine Bouzid,38,38,38,29
+PH301,lecture,Solid State Physics and Devices,1,Tuesday,11:00,12:00,H-106,Houcine Bouzid,38,38,38,29
+PH301,lecture,Solid State Physics and Devices,1,Thursday,11:00,12:00,H-106,Houcine Bouzid,38,38,38,29
+SS104,lecture,History of Kuwait,1,Sunday,13:00,14:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,1,Tuesday,13:00,14:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,1,Thursday,13:00,14:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,2,Sunday,11:00,12:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,2,Tuesday,11:00,12:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,2,Thursday,11:00,12:00,E-101,Mubarak Jazea,38,38,60,29
+SS104,lecture,History of Kuwait,3,Monday,14:00,15:30,E-101,Mubarak Jazea,22,38,60,29
+SS104,lecture,History of Kuwait,3,Wednesday,14:00,15:30,E-101,Mubarak Jazea,22,38,60,29
+SS104,lecture,History of Kuwait,4,Sunday,14:00,15:00,E-101,Mubarak Jazea,26,38,60,29
+SS104,lecture,History of Kuwait,4,Tuesday,14:00,15:00,E-101,Mubarak Jazea,26,38,60,29
+SS104,lecture,History of Kuwait,4,Thursday,14:00,15:00,E-101,Mubarak Jazea,26,38,60,29
+SS111,lecture,Introduction to Economics,1,Sunday,12:00,13:00,F-111,Shumaila Waqar Zaidi,37,38,38,29
+SS111,lecture,Introduction to Economics,1,Tuesday,12:00,13:00,F-111,Shumaila Waqar Zaidi,37,38,38,29
+SS111,lecture,Introduction to Economics,1,Thursday,12:00,13:00,F-111,Shumaila Waqar Zaidi,37,38,38,29
+SS111,lecture,Introduction to Economics,2,Sunday,11:00,12:00,F-211,Shumaila Waqar Zaidi,38,38,38,29
+SS111,lecture,Introduction to Economics,2,Tuesday,11:00,12:00,F-211,Shumaila Waqar Zaidi,38,38,38,29
+SS111,lecture,Introduction to Economics,2,Thursday,11:00,12:00,F-211,Shumaila Waqar Zaidi,38,38,38,29
+SS111,lecture,Introduction to Economics,3,Sunday,14:00,15:00,F-103,Shumaila Waqar Zaidi,22,36,36,29
+SS111,lecture,Introduction to Economics,3,Tuesday,14:00,15:00,F-103,Shumaila Waqar Zaidi,22,36,36,29
+SS111,lecture,Introduction to Economics,3,Thursday,14:00,15:00,F-103,Shumaila Waqar Zaidi,22,36,36,29
+SS111,lecture,Introduction to Economics,4,Monday,09:30,11:00,F-106,Shumaila Waqar Zaidi,16,37,37,29
+SS111,lecture,Introduction to Economics,4,Wednesday,09:30,11:00,F-106,Shumaila Waqar Zaidi,16,37,37,29
+SS111,lecture,Introduction to Economics,6,Sunday,10:00,11:00,F-106,Hasan Ghura,37,37,37,29
+SS111,lecture,Introduction to Economics,6,Tuesday,10:00,11:00,F-106,Hasan Ghura,37,37,37,29
+SS111,lecture,Introduction to Economics,6,Thursday,10:00,11:00,F-106,Hasan Ghura,37,37,37,29
+SS231,lecture,Philosophy and Ethics,3,Sunday,10:00,11:00,F-103,Bedour Alboloushi,30,36,36,29
+SS231,lecture,Philosophy and Ethics,3,Tuesday,10:00,11:00,F-103,Bedour Alboloushi,30,36,36,29
+SS231,lecture,Philosophy and Ethics,3,Thursday,10:00,11:00,F-103,Bedour Alboloushi,30,36,36,29
+SS306,lecture,Economics of Digital Business,1,Monday,11:00,12:30,F-111,Shumaila Waqar Zaidi,3,38,38,29
+SS306,lecture,Economics of Digital Business,1,Wednesday,11:00,12:30,F-111,Shumaila Waqar Zaidi,3,38,38,29

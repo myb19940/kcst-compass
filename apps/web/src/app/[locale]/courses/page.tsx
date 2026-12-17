@@ -1,15 +1,16 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AddForm } from "@/components/AddForm";
 import { Card, Field, Shell } from "@/components/Shell";
-import type { Course } from "@/lib/api";
+import type { CatalogCourse, Course } from "@/lib/api";
 import { load } from "@/lib/load";
+import { CatalogCode } from "@/components/CatalogCode";
 import { addCourseAction } from "../actions";
 
 export default async function Courses({ params }: { params: Promise<{ locale: string }> }) {
   setRequestLocale((await params).locale);
   const t = await getTranslations("courses");
   const tcm = await getTranslations("common");
-  const courses = await load<Course[]>("/courses");
+  const [courses, catalog] = await Promise.all([load<Course[]>("/courses"), load<CatalogCourse[]>("/v1/catalog/courses")]);
   return (
     <Shell current="courses">
       <h1 className="text-2xl font-semibold">{t("title")}</h1>
@@ -41,7 +42,7 @@ export default async function Courses({ params }: { params: Promise<{ locale: st
           submitLabel={t("add")}
           messages={{ duplicate: t("duplicate"), invalid: t("invalid"), generic: tcm("error") }}
         >
-          <Field name="course_code" label={t("code")} required dir="ltr" placeholder="EE312" autoComplete="off" />
+          <CatalogCode catalog={catalog} label={t("code")} hint={t("catalogHint")} placeholder="EE312" />
           <Field name="course_name" label={t("name")} required />
           <Field name="section" label={t("section")} optionalLabel={t("optional")} dir="ltr" />
           <Field name="instructor" label={t("instructor")} optionalLabel={t("optional")} />

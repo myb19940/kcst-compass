@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { displayName, groupByTerm } from "./format";
+import { displayName, groupByTerm, formatDate, formatRange, weekdayName, todayInKuwait } from "./format";
 
 describe("displayName", () => {
   it("prefers Arabic name in Arabic and falls back", () => {
@@ -17,5 +17,21 @@ describe("groupByTerm", () => {
       { term_label: "Fall 2025", c: 3 },
     ]);
     expect(g.map(([t, xs]) => [t, xs.length])).toEqual([["Fall 2025", 2], ["Spring 2026", 1]]);
+  });
+});
+
+describe("calendar formatting", () => {
+  it("formats date-only values without shifting the day", () => {
+    expect(formatDate("2026-01-04", "en")).toBe("4 Jan 2026");
+    expect(formatRange("2026-01-04", "2026-01-11", "en")).toBe("4 Jan 2026 – 11 Jan 2026");
+    expect(formatRange(null, "2025-09-14", "en")).toBe(formatDate("2025-09-14", "en"));
+  });
+  it("names weekdays from Sunday = 0", () => {
+    expect(weekdayName(0, "en")).toBe("Sunday");
+    expect(weekdayName(4, "en")).toBe("Thursday");
+    expect(weekdayName(0, "ar")).toBe("الأحد");
+  });
+  it("gives today's date in Kuwait", () => {
+    expect(todayInKuwait(new Date("2026-12-17T22:30:00Z"))).toBe("2026-12-18");
   });
 });

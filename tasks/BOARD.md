@@ -20,3 +20,4 @@ Owner approved M1 on 2026-12-17 (private GitHub repo). Evidence for VERIFIED tas
 | T-014 | Code review of M1 | 30 Code Review | 01 | T-006, T-011 | VERIFIED (docs/reviews/2026-12-17-T-014-code-review-M1.md) |
 | T-015 | Fix T-013/T-014 high + medium findings | 05 Backend, 12 GPA, 04 DB | 25, 30 | T-013, T-014 | IN_REVIEW |
 | T-016 | Remaining low findings: role scopes in RLS, column-level UPDATE grants, non-superuser API login, CSP/HSTS, hide /api/docs in prod, token revocation, SHA-pinned actions, keep form values on error | 05, 06, 29 | 25, 30 | T-015 | PROPOSED |
+| T-017 | Bring the 4 KCST documents into the app: register, migration 0004, reference loader, calendar/timetable/plan/catalog endpoints and pages | 09 Integration, 04 DB, 05 Backend, 06 Frontend | 25, 27, 30 | T-015 | DONE |

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from fastapi import FastAPI
 
-from compass_api.routes import me
+from compass_api.routes import me, reference
 
 
 def create_app() -> FastAPI:
@@ -13,6 +13,7 @@ def create_app() -> FastAPI:
         return {"status": "ok"}
 
     app.include_router(me.router)
+    app.include_router(reference.router)
     return app
 
 

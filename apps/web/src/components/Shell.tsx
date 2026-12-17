@@ -12,6 +12,9 @@ export async function Shell({ children, current }: { children: React.ReactNode; 
     { href: "/courses", key: "courses" },
     { href: "/history", key: "history" },
     { href: "/gpa", key: "gpa" },
+    { href: "/plan", key: "plan" },
+    { href: "/timetable", key: "timetable" },
+    { href: "/calendar", key: "calendar" },
   ] as const;
   return (
     <>
