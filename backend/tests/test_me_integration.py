@@ -105,3 +105,31 @@ def test_app_role_has_no_access_to_isolated_schemas(engine: Engine, table: str) 
         conn.execute(text("SET LOCAL ROLE compass_app"))
         with pytest.raises(ProgrammingError, match="permission denied"):
             conn.execute(text(f"SELECT 1 FROM {table} LIMIT 1"))
+
+
+def test_history_entry_updates_gpa(client: TestClient, people: dict[str, uuid.UUID]) -> None:
+    """Student E-style flow: one entry updates GPA immediately (no separate sync step)."""
+    h = auth(sub(people, "a"))
+    entry = {
+        "course_code": "MATH101",
+        "course_name": "Calculus I",
+        "credit_units": "3",
+        "final_grade": "b",
+        "term_label": "Fall 2025",
+    }
+    r = client.post("/api/v1/me/history", headers=h, json=entry)
+    assert r.status_code == 201, r.text
+    assert r.json()["final_grade"] == "B" and r.json()["status"] == "completed"
+    assert client.post("/api/v1/me/history", headers=h, json=entry).status_code == 409
+    assert client.get("/api/v1/me/gpa", headers=h).json()["gpa"] == "3.00"
+    t = {**entry, "course_code": "ENG101", "final_grade": "T"}
+    assert client.post("/api/v1/me/history", headers=h, json=t).json()["status"] == "transferred"
+    gpa = client.get("/api/v1/me/gpa", headers=h).json()
+    assert gpa["gpa"] == "3.00" and gpa["earned_credits"] == "6.0"
+    codes = [x["course_code"] for x in client.get("/api/v1/me/history", headers=h).json()]
+    assert sorted(codes) == ["ENG101", "MATH101"]
+
+
+def test_history_rejects_unknown_grade(client: TestClient, people: dict[str, uuid.UUID]) -> None:
+    bad = {"course_code": "CS101", "course_name": "x", "credit_units": "3", "final_grade": "Z", "term_label": "F"}
+    assert client.post("/api/v1/me/history", headers=auth(sub(people, "a")), json=bad).status_code == 422

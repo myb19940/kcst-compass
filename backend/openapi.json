@@ -197,6 +197,152 @@
         "title": "HTTPValidationError",
         "type": "object"
       },
+      "HistoryIn": {
+        "description": "A completed historical course (REQ-034). The grade symbol must exist in the grading policy.",
+        "properties": {
+          "course_code": {
+            "maxLength": 16,
+            "minLength": 2,
+            "pattern": "^[A-Za-z]{1,6}\\s?-?\\d{2,4}[A-Za-z]?$",
+            "title": "Course Code",
+            "type": "string"
+          },
+          "course_name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Course Name",
+            "type": "string"
+          },
+          "credit_units": {
+            "anyOf": [
+              {
+                "maximum": 12.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Credit Units"
+          },
+          "final_grade": {
+            "maxLength": 4,
+            "minLength": 1,
+            "title": "Final Grade",
+            "type": "string"
+          },
+          "instructor": {
+            "anyOf": [
+              {
+                "maxLength": 120,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Instructor"
+          },
+          "section": {
+            "anyOf": [
+              {
+                "maxLength": 16,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section"
+          },
+          "term_label": {
+            "maxLength": 40,
+            "minLength": 1,
+            "title": "Term Label",
+            "type": "string"
+          }
+        },
+        "required": [
+          "course_code",
+          "course_name",
+          "credit_units",
+          "final_grade",
+          "term_label"
+        ],
+        "title": "HistoryIn",
+        "type": "object"
+      },
+      "HistoryOut": {
+        "properties": {
+          "attempt_id": {
+            "format": "uuid",
+            "title": "Attempt Id",
+            "type": "string"
+          },
+          "course_code": {
+            "title": "Course Code",
+            "type": "string"
+          },
+          "course_name": {
+            "title": "Course Name",
+            "type": "string"
+          },
+          "credit_units": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Credit Units"
+          },
+          "final_grade": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Final Grade"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "term_label": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Term Label"
+          }
+        },
+        "required": [
+          "attempt_id",
+          "course_code",
+          "course_name",
+          "credit_units",
+          "final_grade",
+          "term_label",
+          "status",
+          "source"
+        ],
+        "title": "HistoryOut",
+        "type": "object"
+      },
       "MeOut": {
         "properties": {
           "display_name_ar": {
@@ -536,6 +682,116 @@
           }
         },
         "summary": "Get Gpa",
+        "tags": [
+          "me"
+        ]
+      }
+    },
+    "/api/v1/me/history": {
+      "get": {
+        "operationId": "list_history_api_v1_me_history_get",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "authorization",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/HistoryOut"
+                  },
+                  "title": "Response List History Api V1 Me History Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List History",
+        "tags": [
+          "me"
+        ]
+      },
+      "post": {
+        "operationId": "add_history_api_v1_me_history_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "authorization",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HistoryIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HistoryOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Add History",
         "tags": [
           "me"
         ]

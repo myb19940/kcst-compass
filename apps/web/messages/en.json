@@ -1,0 +1,34 @@
+{
+  "app": { "name": "KCST Compass", "skip": "Skip to content" },
+  "nav": { "home": "Home", "courses": "My Courses", "history": "Academic History", "gpa": "GPA", "signOut": "Sign out", "language": "العربية", "theme": "Theme" },
+  "home": {
+    "hello": "Hello, {name}",
+    "universityId": "University ID",
+    "nextLecture": "Next lecture",
+    "nextExam": "Next exam",
+    "currentGpa": "Current GPA",
+    "currentCourses": "Current courses",
+    "notifications": "Notifications",
+    "noNotifications": "No new notifications",
+    "emergency": "Emergency support",
+    "notSet": "Not added yet",
+    "noCourses": "You haven't added any courses yet."
+  },
+  "courses": {
+    "title": "My Courses",
+    "intro": "Courses you are already registered in at KCST.",
+    "add": "Add course", "code": "Course code", "name": "Course name", "section": "Section", "instructor": "Instructor", "credits": "Credit units",
+    "optional": "optional", "grades": "Grades", "details": "Details", "empty": "No courses yet.", "duplicate": "This course is already in My Courses.", "invalid": "Check the course code and name."
+  },
+  "history": {
+    "title": "Academic History", "add": "Add past course", "grade": "Final grade", "term": "Semester", "empty": "No past courses recorded yet.",
+    "duplicate": "This course is already recorded for that semester.", "invalid": "Check the details. The grade must be an official grade symbol."
+  },
+  "gpa": {
+    "title": "GPA", "cumulative": "Cumulative GPA", "gpaCredits": "GPA credits", "earnedCredits": "Earned credits", "none": "No graded courses yet",
+    "placeholder": "Calculated with a provisional grading scale until KCST confirms its official policy.",
+    "retake": "Your history includes a repeated course. The GPA will appear once KCST's retake policy is confirmed."
+  },
+  "login": { "title": "Sign in", "dev": "Development sign-in (synthetic accounts only)", "subject": "Account subject", "submit": "Sign in", "unavailable": "Sign-in is not configured yet." },
+  "common": { "save": "Save", "error": "Something went wrong. Try again." }
+}

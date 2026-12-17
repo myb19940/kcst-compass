@@ -1,0 +1,10 @@
+{
+  "name": "kcst-compass",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "web:dev": "pnpm --filter @kcst-compass/web dev",
+    "web:build": "pnpm --filter @kcst-compass/web build",
+    "web:test": "pnpm --filter @kcst-compass/web test"
+  }
+}

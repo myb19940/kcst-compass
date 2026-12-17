@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* Design tokens (knowledge/design-system/TOKENS.md). Brand maroon is provisional until KCST supplies official hex values. */
+:root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --surface-2: #f6f4f1;
+  --border: #ececec;
+  --text: #1a1a1a;
+  --muted: #5f5f5f;
+  --brand: #7a1f2b;
+  --brand-contrast: #ffffff;
+  --danger: #b42318;
+  --warning: #8a5a00;
+}
+:root[data-theme="dark"] {
+  --bg: #161616;
+  --card: #222222;
+  --surface-2: #1c1c1c;
+  --border: #303030;
+  --text: #f2f2f2;
+  --muted: #b0b0b0;
+  --brand: #e08a96;
+  --brand-contrast: #161616;
+  --danger: #ff8a80;
+  --warning: #f5c26b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-contrast: var(--brand-contrast);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+}
+
+html { background: var(--bg); color: var(--text); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
