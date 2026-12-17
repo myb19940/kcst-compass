@@ -16,13 +16,10 @@ export function AddForm({
 }) {
   const [state, formAction, pending] = useActionState(action, {});
   return (
-    <form action={formAction} className="grid gap-3 sm:grid-cols-2">
+    <form action={formAction} className="grid gap-4 sm:grid-cols-2">
       {children}
-      <div className="flex items-center gap-3 sm:col-span-2">
-        <button
-          disabled={pending}
-          className="rounded-md bg-brand px-4 py-2 text-sm font-medium text-brand-contrast disabled:opacity-60"
-        >
+      <div className="flex flex-wrap items-center gap-3 sm:col-span-2">
+        <button disabled={pending} className="btn btn-primary">
           {submitLabel}
         </button>
         {state.error ? (

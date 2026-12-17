@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AddForm } from "@/components/AddForm";
-import { Card, Field, Shell } from "@/components/Shell";
+import { Card, Field, PageHeader, Shell } from "@/components/Shell";
 import type { CatalogCourse, Course } from "@/lib/api";
 import { load } from "@/lib/load";
 import { CatalogCode } from "@/components/CatalogCode";
@@ -13,23 +13,22 @@ export default async function Courses({ params }: { params: Promise<{ locale: st
   const [courses, catalog] = await Promise.all([load<Course[]>("/courses"), load<CatalogCourse[]>("/v1/catalog/courses")]);
   return (
     <Shell current="courses">
-      <h1 className="text-2xl font-semibold">{t("title")}</h1>
-      <p className="mb-5 text-sm text-muted">{t("intro")}</p>
+      <PageHeader title={t("title")} subtitle={t("intro")} />
       {courses.length === 0 ? (
-        <p className="mb-6 text-muted">{t("empty")}</p>
+        <p className="mb-8 text-muted">{t("empty")}</p>
       ) : (
-        <ul className="mb-6 grid gap-3 sm:grid-cols-2">
+        <ul className="mb-8 grid gap-4 sm:grid-cols-2">
           {courses.map((c) => (
-            <li key={c.attempt_id} className="rounded-xl border border-border bg-card p-4">
-              <p className="font-medium">
+            <li key={c.attempt_id} className="rounded-xl border border-border bg-card p-5 shadow-card">
+              <p className="font-semibold">
                 <span dir="ltr">{c.course_code}</span> · {c.course_name}
               </p>
-              <p className="text-sm text-muted">
+              <p className="mt-0.5 text-sm text-muted">
                 {[c.section, c.instructor, c.credit_units].filter(Boolean).join(" · ") || "\u00a0"}
               </p>
-              <div className="mt-3 flex gap-4 text-sm">
+              <div className="mt-3 flex gap-4 border-t border-border pt-3 text-sm">
                 {/* Grades and Details pages arrive in M2 (grade tracking). */}
-                <span className="text-brand">{t("grades")}</span>
+                <span className="font-medium text-brand">{t("grades")}</span>
                 <span className="text-muted">{t("details")}</span>
               </div>
             </li>
